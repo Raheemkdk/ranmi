@@ -16,6 +16,7 @@ const cookieParser = require('cookie-parser');
 const bodyParser   = require('body-parser');
 const session      = require('express-session');
 
+// Getting things from env
 const uri = process.env.MONGODB_URI
 // console.log(configDB.URI)
 let db
@@ -60,12 +61,14 @@ console.log('The magic happens on port ' + port);
 
 app.use(express.static(__dirname));
 
-app.get('/api/districts', async (req, res) => {
-  const address = req.query.address;
-
+app.put('/api/districts', async (req, res) => {
+  const address = req.body.districtName;
+  console.log(address)
   try {
     const response = await fetch(
-      `https://api.districtapi.dev/v1/districts?address=${encodeURIComponent(address)}`,
+      //Encoded URI Compoenent is a way to clean input so it works in uri(spaces replaced with '+')
+      `https://api.districtapi.dev/v1/districts/search?name=${encodeURIComponent(address)}`,
+      // `https://api.districtapi.dev/v1/districts/{${disId}}/schools?type=${encodeURIComponent(disId)}`,
       {
         headers: {
           'X-API-Key': process.env.DISTRICT_API_KEY
@@ -74,7 +77,39 @@ app.get('/api/districts', async (req, res) => {
     );
 
     const data = await response.json();
-    res.status(response.status).json(data);
+    const disId = data.data[0].ncesId
+
+    const schoolResponse = await fetch(
+      //Encoded URI Compoenent is a way to clean input so it works in uri(spaces replaced with '+')
+      `https://api.districtapi.dev/v1/districts/${disId}/schools?`,
+      // `https://api.districtapi.dev/v1/districts/${disId}/schools?type=${encodeURIComponent(disId)}`,
+      {
+        headers: {
+          'X-API-Key': process.env.DISTRICT_API_KEY
+        }
+      }
+    );
+
+    const schoolData = await schoolResponse.json();
+    const schId = schoolData.data[0].ncesId
+    console.log(schoolData)
+
+    const schIdRes = await fetch(
+      //Encoded URI Compoenent is a way to clean input so it works in uri(spaces replaced with '+')
+      `https://api.districtapi.dev/v1/schools/${schId}?`,
+      // `https://api.districtapi.dev/v1/districts/${disId}/schools?type=${encodeURIComponent(disId)}`,
+      {
+        headers: {
+          'X-API-Key': process.env.DISTRICT_API_KEY
+        }
+      }
+    );
+
+    const schIdData = await schIdRes.json();
+    console.log(schIdData)
+
+    res.status(response.status).json({data, schoolData, schIdData});
+    
 
   } catch (error) {
     console.error(error);

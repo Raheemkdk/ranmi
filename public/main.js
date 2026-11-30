@@ -32,21 +32,33 @@
 // }
 
 let visInformation = document.querySelector('#output');
+let schInformation = document.querySelector('#schOutput');
+
+let url = 'https://api.districtapi.dev'
 
 document.querySelector('button').addEventListener('click', school);
 
 function school() {
   const userInput = document.querySelector('input').value;
-
-  fetch(`/api/districts?address=${encodeURIComponent(userInput)}`)
-    .then(res => res.json())
-    .then(data => {
-      console.log(data);
-      visInformation.innerText = JSON.stringify(data, null, 2);
+// Fetch returns a promise and is the way you send things to the server
+  fetch('api/districts', {
+      method: 'PUT',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({
+        'districtName': userInput
+      })
     })
-    .catch(error => {
-      console.error(error);
-    });
+  // console.log(userInput)
+  .then(res =>res.json())
+  .then(data => {
+    // console.log(data.schoolData)
+    // console.log(data.schIdData)
+    console.log(data.data.data[0].ncesId)
+    visInformation.innerText = data.data.data[0].ncesId
+    schInformation.innerText = data.schoolData
+  })
 }
 // const thumbUp = document.getElementsByClassName("fa-thumbs-up");
 // const unpaid = document.getElementsByClassName("unpaidBtn");
