@@ -1,57 +1,114 @@
 <!doctype html>
 <html>
+
 <head>
     <title>RANMI</title>
     <!-- <link rel="stylesheet" href="//netdna.bootstrapcdn.com/bootstrap/3.0.2/css/bootstrap.min.css"> -->
     <!-- <link rel="stylesheet" href="//netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.min.css"> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Pixelify+Sans:wght@400..700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<div class="container">
+    <div class="container">
 
-    <div class="jumbotron text-center">
-        <!-- <img src="img/ranmiLogo.png" alt="Ranmi Logo"> -->
-         <div class="demName">
-            <h2>RANMI</h2>
-         </div>
-        <!-- <img src="img/savage21.jpg" alt="21 Savage Profile Photo"> -->
-        <div class="signup">
-         <!-- <p>Login</p> -->
-        <a href="/login" class="btn btn-default"><span class="fa fa-user"></span>LOGIN</a>
-        <!-- <p>Signup</p> -->
-         <div class="gold">
-            <a href="/signup" class="btn btn-default"><span class="fa fa-user"></span>SIGNUP</a> 
-         </div>
-        </div> 
+        <div class="jumbotron text-center">
+            <!-- <img src="img/nameLogo.png" alt="Ranmi Logo"> -->
+            <div class="demName">
+                <img src="img/nameLogo.png" alt="Ranmi Logo">
+                <!-- <h2>RANMI</h2> -->
+            </div>
+            <!-- <img src="img/savage21.jpg" alt="21 Savage Profile Photo"> -->
+            <div class="signup">
+                <!-- <p>Login</p> -->
+                <a href="/login" class="btn btn-default gold"><span class="fa fa-user"></span>LOGIN</a>
+                <!-- <p>Signup</p> -->
+                <div class="gold">
+                    <a href="/signup" class="btn btn-default"><span class="fa fa-user"></span>SIGNUP</a>
+                </div>
+            </div>
+        </div>
+
+        <main>
+            <h1>Your Guide to <br>School in the U.S.</h1>
+            <p>A guide, learning hub, and a games-style journey to help immigrant students understand,prepare, and
+                thrive in the American education system</p>
+        </main>
+
+
+
+        <!-- <section class="card">
+<section class="guide">
+    <span class="guide-icon">🗺️</span>
+    <h3>Grade Match</h3>
+    <p>Compare your previous grade level to the U.S. system.</p>
+    <span class="guide-arrow">→</span>
+</section>
+
+  <section class="guide">
+    <span class="guide-icon">🗺️</span>
+    <h3>Grade Match</h3>
+    <p>Compare your previous grade level to the U.S. system.</p>
+    <span class="guide-arrow">→</span>
+</section>
+
+  <section class="guide">
+    <span class="guide-icon">🗺️</span>
+    <h3>Grade Match</h3>
+    <p>Compare your previous grade level to the U.S. system.</p>
+    <span class="guide-arrow">→</span>
+</section>
+</section> -->
+        <section class="guide">
+
+            <div class="imgPic">
+                <img src="/public/img/gradeMatch.png"
+                    alt="pixel image with a board showing the globe and us with an arrow">
+            </div>
+            <div class="wording">
+                <h3>Grade Match</h3>
+                <p>Moving to a new country shouldn't mean falling behind. Compare your previous grade level to the U.S.
+                    education system,
+                    understand academic expectations, and prepare for your next school year with confidence.</p>
+            </div>
+
+
+        </section>
+
+        <section class="guide">
+            <div class="wording">
+                <h3>U.S slang practice</h3>
+                <p>Explore American slang, common expressions, and school vocabulary through fun,
+                    interactive exercises designed to help you feel more comfortable around your peers.</p>
+            </div>
+            <div class="imgPic">
+                <img src="/public/img/classroomPractice.jpg" alt="pixel image with teacher helping a student">
+            </div>
+        </section>
+        <section class="guide">
+            <div class="imgPic">
+                <img src="/public/img/oppo.jpg" alt="pixel image with teacher helping a student">
+            </div>
+            <div class="wording">
+                <h3>Resources & Programs</h3>
+                <p>Explore tutoring services, English language programs, scholarships, academic support, and
+                    educational opportunities local to you.</p>
+            </div>
+        </section>
+
+
+        <!-- <input type="text" placeholder="Search US School">
+        <button>Search</button> -->
+
+        <p id="output"></p>
+        <p id="schOutput"></p>
+
     </div>
-
-    <main>
-        <h1>Your Guide to School in the U.S.</h1>
-        <p>A guide, learning hub, and a games-style journey to help immigrant students understand,prepare, and thrive in the American education system</p>
-    </main>
-
-    <div class="feature">
-       <div class="cards">
-        <h3>Grade Match</h3>
-        <p>Compare previous grade level  to U.S system</p>
-    </div>
-    <div class="cards" >
-        <h3>U.S slang practice</h3>
-        <p>Learn common expressions and everyday language</p>
-    </div>
-    <div class="cards">
-        <h3>Resources & Programs</h3>
-        <p>Find support programs,scholarships and oppurtunities</p>
-    </div> 
-    </div>
-
-    <input type="text" placeholder="Search US School">
-    <button >Search</button>
-
-    <p id="output"></p>
-    <p id="schOutput"></p>
-
-</div>
-<script src="main.js"></script>
+    <script src="main.js"></script>
 </body>
+
 </html>

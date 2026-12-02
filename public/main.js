@@ -53,10 +53,11 @@ function school() {
   // console.log(userInput)
   .then(res =>res.json())
   .then(data => {
-    // console.log(data.schoolData)
-    // console.log(data.schIdData)
-    console.log(data.data.data[0].ncesId)
-    visInformation.innerText = data.data.data[0].ncesId
+    console.log(data)
+    console.log(data.schoolData)
+    console.log(data.schIdData)
+    console.log(data.data.data[5].ncesId)
+    visInformation.innerText = data.data.data[5].ncesId
     schInformation.innerText = data.schoolData
   })
 }
