@@ -63,19 +63,21 @@ console.log(Array.isArray(data.schoolData.data))
     schInformation.innerText = data.schoolData[0]
 
     data.schoolData.data.forEach(school=>{
-      let sectionSee = document.getElementById('pepSee')
+        let schoolCard = document.createElement('a');
           let schoolnames = document.createElement('p')
           schoolnames.innerText = school.name
           let schooladdy = document.createElement('p')
           schooladdy.innerText = `${school.address.street},${school.address.city},${school.address.state},${school.address.zip}`
           // schInformation.innerText += school.name
-          const googly = document.createDocumentFragment();
-          googly.appendChild(schoolnames);
-          googly.appendChild(schooladdy);
           // document.getElementById('pepSee').appendChild(schoolnames,schooladdy)
-          sectionSee.appendChild(googly)
+          schoolCard.appendChild(googly)
+          sectionSee.appendChild(schoolCard)
     }
     )
+    let sectionSee = document.getElementById('pepSee')
+    const googly = document.createDocumentFragment();
+          googly.appendChild(schoolnames);
+          googly.appendChild(schooladdy);
   })
 }
 // const thumbUp = document.getElementsByClassName("fa-thumbs-up");
