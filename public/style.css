@@ -53,6 +53,9 @@ body{
 .gold:nth-child(1){
   background-color: rgb(40, 199, 227);
 }
+.gold:nth-child(2){
+  background-color: gold;
+}
 main{
   padding: 150px;
   height: 700px;
@@ -128,6 +131,14 @@ p{
       transform: rotate(-8deg)
     }
   }
+}
+
+#pepSee{
+  p{
+background-color: red;
+  border:5px solid yellow;
+  }
+  
 }
 
 /* .slang{

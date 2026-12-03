@@ -36,7 +36,7 @@ let schInformation = document.querySelector('#schOutput');
 
 let url = 'https://api.districtapi.dev'
 
-document.querySelector('button').addEventListener('click', school);
+document.querySelector('#searchDistrict').addEventListener('click', school);
 
 function school() {
   const userInput = document.querySelector('input').value;
@@ -56,9 +56,26 @@ function school() {
     console.log(data)
     console.log(data.schoolData)
     console.log(data.schIdData)
-    console.log(data.data.data[5].ncesId)
-    visInformation.innerText = data.data.data[5].ncesId
-    schInformation.innerText = data.schoolData
+    console.log(data.data.data[0].ncesId)
+    console.log(Array.isArray(data.schoolData))
+console.log(Array.isArray(data.schoolData.data))
+    visInformation.innerText = data.data.data[0].ncesId
+    schInformation.innerText = data.schoolData[0]
+
+    data.schoolData.data.forEach(school=>{
+      let sectionSee = document.getElementById('pepSee')
+          let schoolnames = document.createElement('p')
+          schoolnames.innerText = school.name
+          let schooladdy = document.createElement('p')
+          schooladdy.innerText = `${school.address.street},${school.address.city},${school.address.state},${school.address.zip}`
+          // schInformation.innerText += school.name
+          const googly = document.createDocumentFragment();
+          googly.appendChild(schoolnames);
+          googly.appendChild(schooladdy);
+          // document.getElementById('pepSee').appendChild(schoolnames,schooladdy)
+          sectionSee.appendChild(googly)
+    }
+    )
   })
 }
 // const thumbUp = document.getElementsByClassName("fa-thumbs-up");
