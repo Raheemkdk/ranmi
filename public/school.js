@@ -29,7 +29,17 @@ console.log(school)
     "04", "05", "06", "07", "08",
     "09", "10", "11", "12"
     ];
-    allGrades.slice(allGrades.indexOf(school.grades.low),allGrades.indexOf(school.grades.high) + 1)
+    // needed to put this in a var to use it
+    const avalGrades = allGrades.slice(allGrades.indexOf(school.grades.low),allGrades.indexOf(school.grades.high) + 1)
+
+    const grades = document.getElementById('gradeBtn')
+    avalGrades.forEach(year =>{
+        const getBtn = document.createElement('button')
+        getBtn.innerText = grade;
+        // getBtn.value = grade;
+        gradeContainer.appendChild(button);
+
+    })
 
     })
 
