@@ -34,10 +34,13 @@ console.log(school)
 
     const grades = document.getElementById('gradeBtn')
     avalGrades.forEach(year =>{
-        const getBtn = document.createElement('button')
-        getBtn.innerText = grade;
-        // getBtn.value = grade;
-        gradeContainer.appendChild(button);
+        const grdBtn = document.createElement('button')
+        grdBtn.innerText = year;
+
+        grdBtn.addEventListener('click', () => {
+        console.log(year);
+    })
+        grades.appendChild(grdBtn);
 
     })
 
