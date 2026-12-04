@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <title>Ranmi</title>
+    <!-- <link rel="stylesheet" href="//netdna.bootstrapcdn.com/bootstrap/3.0.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="//netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.min.css"> -->
+    <!-- Added extra slash to tell the browser to go back to the style since the new routes adds extra stuff -->
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="container">
+    <div class="jumbotron text-center">
+            <!-- <img src="img/nameLogo.png" alt="Ranmi Logo"> -->
+            <div class="demName">
+                <img src="/img/nameLogo.png" alt="Ranmi Logo">
+                <!-- <h2>RANMI</h2> -->
+            </div>
+        
+        <div class="signup">
+                <!-- <p>Login</p> -->
+                <a href="/logout" class="btn btn-default btn-sm gold">Logout</a>
+                <!-- <p>Signup</p> -->
+                    <a href="/signup" class="btn btn-default gold"><span class="fa fa-user"></span>Resources</a>
+
+            </div>
+    </div>
+
+    <h1>School Information</h1>
+
+    <section 
+    id="schoolInfo" data-id="<%= schoolId %>">
+
+    <h2 id="schoolName"></h2>
+
+    <p id="schoolDistrict"></p>
+
+    <p id="schoolAddress"></p>
+
+    <p id="schoolPhone"></p>
+
+    <p id="schoolGrades"></p>
+
+    <p id="schoolEnrollment"></p>
+
+    <p id="schoolWebsite"></p>
+    </section>
+</div>
+    <!-- School Name -->
+     <!-- Schoolhistory -->
+      <script src="/school.js"></script>
+</body>
+</html>

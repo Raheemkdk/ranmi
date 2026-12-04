@@ -3,18 +3,33 @@ module.exports = function(app, passport, db) {
 
 // normal routes ===============================================================
 
-    // show the home page (will also have our login links)
+    // creating database without mongoose in MongoDbn
     app.get('/', function(req, res) {
+      db.collection('test').insertOne({'district' : 'Neshaminy', 'schools' : [{'name': 'Neshaminy Hs'}]})
         res.render('index.ejs');
     });
-
+    //show the home page (will also have our login links)
     // PROFILE SECTION =========================
     app.get('/profile', isLoggedIn, function(req, res) {
         db.collection('messages').find().toArray((err, result) => {
           if (err) return console.log(err)
           res.render('profile.ejs', {
+            
             user : req.user,
-            messages: result
+            school: result
+          })
+        })
+    });
+
+    // School SECTION =========================
+    app.get('/school/:id', isLoggedIn, function(req, res) {
+        db.collection('messages').find().toArray((err, result) => {
+          if (err) return console.log(err)
+          res.render('school.ejs', {
+            
+            user : req.user,
+            // key should match what the client side is
+            schoolId: req.params.id
           })
         })
     });

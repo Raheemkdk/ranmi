@@ -3,11 +3,12 @@ const mongoose = require('mongoose');
 // const bcrypt   = require('bcrypt-nodejs');
 
 // define the schema for our user model
-const nameSchema = mongoose.Schema({
+const districtSchema = mongoose.Schema({
 
-    local            : {
-        email        : String,
-        password     : String
+    address            : {
+        street       : String,
+        city          : String,
+        street       : String,
     },
     facebook         : {
         id           : String,
@@ -31,4 +32,4 @@ const nameSchema = mongoose.Schema({
 });
 
 
-module.exports = mongoose.model('User', userSchema);
+module.exports = mongoose.model('Districts', districtSchema);

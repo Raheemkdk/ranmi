@@ -1,36 +1,3 @@
-// const searching = document.querySelector('button').addEventListener('click', school)
-// function school(){
-//   const userInput = document.querySelector('input').value
-//   curl "https://api.districtapi.dev/v1/districts?address=12865+Main+St+Apple+Valley+CA" \
-//   -H "X-API-Key: da_live_92ac9ce4aa17e4d8b01655d6465a32935e579765ff7ab55652a7249303f7f93c"
-// fetch(`https://api.districtapi.dev/v1/districts/search`)
-//   .then(res => res.json())
-//   .then(data => {
-//     console.log(data)
-//   })
-// }
-// console.log('I am here')
-// let visInformation = document.querySelector('#output')
-// const searching = document.querySelector('button').addEventListener('click', school)
-// function school() {
-// const userInput = document.querySelector('input').value;
-
-//   fetch(`https://api.districtapi.dev/v1/districts?address=${encodeURIComponent(userInput)}`, {
-//     headers: {
-//       'X-API-Key': 'da_live_92ac9ce4aa17e4d8b01655d6465a32935e579765ff7ab55652a7249303f7f93c'
-//     }
-//   })
-//   .then(res => res.json())
-//   .then(data => {
-//     console.log(data);
-//     visInformation.innerText = data
-    
-//   })
-//   .catch(error => {
-//     console.error(error);
-//   });
-// }
-
 let visInformation = document.querySelector('#output');
 let schInformation = document.querySelector('#schOutput');
 
@@ -38,7 +5,8 @@ let url = 'https://api.districtapi.dev'
 
 document.querySelector('#searchDistrict').addEventListener('click', school);
 
-function school() {
+function school(e) {
+  e.preventDefault()
   const userInput = document.querySelector('input').value;
 // Fetch returns a promise and is the way you send things to the server
   fetch('api/districts', {
@@ -57,27 +25,31 @@ function school() {
     console.log(data.schoolData)
     console.log(data.schIdData)
     console.log(data.data.data[0].ncesId)
-    console.log(Array.isArray(data.schoolData))
-console.log(Array.isArray(data.schoolData.data))
     visInformation.innerText = data.data.data[0].ncesId
-    schInformation.innerText = data.schoolData[0]
+    schInformation.innerText = `Total School in District: ${data.schoolData.length}`
 
-    data.schoolData.data.forEach(school=>{
+ let sectionSee = document.getElementById('pepSee')
+    data.schoolData.forEach(school=>{
         let schoolCard = document.createElement('a');
-          let schoolnames = document.createElement('p')
+        // route to my other ejs for the specific school people click on
+        schoolCard.setAttribute("href", `/school/${school.ncesId}`)
+          let schoolnames = document.createElement('dt')
           schoolnames.innerText = school.name
-          let schooladdy = document.createElement('p')
+          let schooladdy = document.createElement('dd')
           schooladdy.innerText = `${school.address.street},${school.address.city},${school.address.state},${school.address.zip}`
           // schInformation.innerText += school.name
           // document.getElementById('pepSee').appendChild(schoolnames,schooladdy)
-          schoolCard.appendChild(googly)
-          sectionSee.appendChild(schoolCard)
+        //   const googly = document.createDocumentFragment();
+        //   googly.appendChild(schoolnames);
+        //   googly.appendChild(schooladdy);
+        // schoolCard.appendChild(googly)
+          schoolCard.appendChild(schoolnames);
+          schoolCard.appendChild(schooladdy);
+        sectionSee.appendChild(schoolCard)
     }
     )
-    let sectionSee = document.getElementById('pepSee')
-    const googly = document.createDocumentFragment();
-          googly.appendChild(schoolnames);
-          googly.appendChild(schooladdy);
+
+
   })
 }
 // const thumbUp = document.getElementsByClassName("fa-thumbs-up");

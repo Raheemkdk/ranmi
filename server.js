@@ -3,18 +3,19 @@
 // set up ======================================================================
 // get all the tools we need
 require('dotenv').config()
-const express  = require('express');
-const app      = express();
-const port     = process.env.PORT || 8080;
+const express = require('express');
+const app = express();
+const port = process.env.PORT || 8080;
 const MongoClient = require('mongodb').MongoClient
 const mongoose = require('mongoose');
 const passport = require('passport');
-const flash    = require('connect-flash');
+const flash = require('connect-flash');
 
-const morgan       = require('morgan');
+const morgan = require('morgan');
 const cookieParser = require('cookie-parser');
-const bodyParser   = require('body-parser');
-const session      = require('express-session');
+const bodyParser = require('body-parser');
+const session = require('express-session');
+const { data } = require('react-router-dom');
 
 // Getting things from env
 const uri = process.env.MONGODB_URI
@@ -23,7 +24,7 @@ let db
 
 // configuration ===============================================================
 mongoose.connect(uri, (err, database) => {
-  
+
   if (err) return console.log(err)
   db = database
   require('./app/routes.js')(app, passport, db);
@@ -43,9 +44,9 @@ app.set('view engine', 'ejs'); // set up ejs for templating
 
 // required for passport
 app.use(session({
-    secret: 'rcbootcamp2021b', // session secret
-    resave: true,
-    saveUninitialized: true
+  secret: 'rcbootcamp2021b', // session secret
+  resave: true,
+  saveUninitialized: true
 }));
 app.use(passport.initialize());
 app.use(passport.session()); // persistent login sessions
@@ -61,58 +62,110 @@ console.log('The magic happens on port ' + port);
 
 app.use(express.static(__dirname));
 
+// District Api 
 app.put('/api/districts', async (req, res) => {
-  const address = req.body.districtName;
-  console.log(address)
+  const userDisInp = req.body.districtName;
+  let schoolData; 
+  let districtData;
+  // console.log(address)
   try {
-    const response = await fetch(
-      //Encoded URI Compoenent is a way to clean input so it works in uri(spaces replaced with '+')
-      `https://api.districtapi.dev/v1/districts/search?name=${encodeURIComponent(address)}`,
-      // `https://api.districtapi.dev/v1/districts/{${disId}}/schools?type=${encodeURIComponent(disId)}`,
-      {
-        headers: {
-          'X-API-Key': process.env.DISTRICT_API_KEY
+    const dbDistrictData = await db.collection('district').findOne({ 'district': userDisInp })
+    if (dbDistrictData) {
+      districtData = dbDistrictData.districtData
+      schoolData = dbDistrictData.schools
+    }
+    else {
+
+
+      const response = await fetch(
+        //Encoded URI Compoenent is a way to clean input so it works in uri(spaces replaced with '+')
+        `https://api.districtapi.dev/v1/districts/search?name=${encodeURIComponent(userDisInp)}`,
+        {
+          headers: {
+            'X-API-Key': process.env.DISTRICT_API_KEY
+          }
         }
-      }
-    );
+      );
 
-    const data = await response.json();
-    const disId = data.data[0].ncesId
+      districtData = await response.json();
+      console.log('Search input:', address);
+    console.log('API status:', response.status);
+      console.log('District response:', districtData);
+      const disId = districtData.data[0].ncesId
+      console.log(disId)                   
 
-    const schoolResponse = await fetch(
-      //Encoded URI Compoenent is a way to clean input so it works in uri(spaces replaced with '+')
-      `https://api.districtapi.dev/v1/districts/${disId}/schools?`,
-      // `https://api.districtapi.dev/v1/districts/${disId}/schools?type=${encodeURIComponent(disId)}`,
-      {
-        headers: {
-          'X-API-Key': process.env.DISTRICT_API_KEY
+      const schoolResponse = await fetch(
+        //Encoded URI Compoenent is a way to clean input so it works in uri(spaces replaced with '+')
+        `https://api.districtapi.dev/v1/districts/${disId}/schools?`,
+        {
+          headers: {
+            'X-API-Key': process.env.DISTRICT_API_KEY
+          }
         }
-      }
-    );
+      );
 
-    const schoolData = await schoolResponse.json();
-    const schId = schoolData.data[0].ncesId
-    console.log(schoolData)
+      const schoolResJson = await schoolResponse.json();
+      schoolData = schoolResJson//.data
+      db.collection('district').insertOne({ 'district': userDisInp, 'schools': schoolData, 'districtData': districtData})
 
-    const schIdRes = await fetch(
-      //Encoded URI Compoenent is a way to clean input so it works in uri(spaces replaced with '+')
-      `https://api.districtapi.dev/v1/schools/${schId}?`,
-      // `https://api.districtapi.dev/v1/districts/${disId}/schools?type=${encodeURIComponent(disId)}`,
-      {
-        headers: {
-          'X-API-Key': process.env.DISTRICT_API_KEY
-        }
-      }
-    );
+    } //end of else
 
-    const schIdData = await schIdRes.json();
-    console.log(schIdData)
+    // const schId = schoolResJson.data[0].ncesId
+    // console.log(schoolResJson)
 
-    res.status(response.status).json({data, schoolData, schIdData});
-    
+    // const schIdRes = await fetch(
+    //   `https://api.districtapi.dev/v1/schools/${schId}?`,
+
+    //   {
+    //     headers: {
+    //       'X-API-Key': process.env.DISTRICT_API_KEY
+    //     }
+    //   }
+    // );
+
+    // const schIdData = await schIdRes.json();
+    // console.log(schIdData)
+
+    res.json({ data : districtData, schoolData: schoolData, schIdData : 'not here' });
+
 
   } catch (error) {
     console.error(error);
     res.status(500).json({ error: 'API request failed' });
   }
 });
+
+// School page 
+app.get('/api/schools/:id', async(req,res)=> {
+  const schoolId = req.params.id
+  let schIdData;
+   try {
+        const dbSchoolData = await db.collection('schools').findOne({'nces-Id': schoolId});
+        if (dbSchoolData) {
+            schIdData = dbSchoolData.schoolInfo;
+            console.log('School retrieved from MongoDB');
+        } 
+        else {
+            const schIdRes = await fetch(`https://api.districtapi.dev/v1/schools/${schoolId}?`,
+      {
+        headers: {
+          'X-API-Key': process.env.DISTRICT_API_KEY
+        }
+      }
+    )
+      schIdData = await schIdRes.json();
+      await db.collection('schools').insertOne({'nces-Id' : schoolId, 'schoolInfo' : schIdData})
+      console.log('School retrieved from Api')
+  }
+  
+  res.json(schIdData);
+
+    }
+    catch (error) {
+        console.error(error);
+        res.status(500).json({ error: 'API request failed' });
+    } 
+  }
+)
+
+
