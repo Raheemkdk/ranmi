@@ -15,7 +15,7 @@ const morgan = require('morgan');
 const cookieParser = require('cookie-parser');
 const bodyParser = require('body-parser');
 const session = require('express-session');
-const { data } = require('react-router-dom');
+// const { data } = require('react-router-dom');
 
 // Getting things from env
 const uri = process.env.MONGODB_URI

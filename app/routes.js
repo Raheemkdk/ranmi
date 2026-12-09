@@ -1,147 +1,194 @@
 const { ObjectId } = require('mongodb')
-module.exports = function(app, passport, db) {
 
-// normal routes ===============================================================
+// Load the Saved Schools Model
+const savedSchool = require('./models/savedSchools.js');
+module.exports = function (app, passport, db) {
 
-    // creating database without mongoose in MongoDbn
-    app.get('/', function(req, res) {
-      db.collection('test').insertOne({'district' : 'Neshaminy', 'schools' : [{'name': 'Neshaminy Hs'}]})
-        res.render('index.ejs');
-    });
-    //show the home page (will also have our login links)
-    // PROFILE SECTION =========================
-    app.get('/profile', isLoggedIn, function(req, res) {
-        db.collection('messages').find().toArray((err, result) => {
-          if (err) return console.log(err)
-          res.render('profile.ejs', {
-            
-            user : req.user,
-            school: result
-          })
-        })
-    });
+  // normal routes ===============================================================
 
-    // School SECTION =========================
-    app.get('/school/:id', isLoggedIn, function(req, res) {
-        db.collection('messages').find().toArray((err, result) => {
-          if (err) return console.log(err)
-          res.render('school.ejs', {
-            
-            user : req.user,
-            // key should match what the client side is
-            schoolId: req.params.id
-          })
-        })
-    });
+  // creating database without mongoose in MongoDbn
+  app.get('/', function (req, res) {
+    db.collection('test').insertOne({ 'district': 'Neshaminy', 'schools': [{ 'name': 'Neshaminy Hs' }] })
+    res.render('index.ejs');
+  });
+  //show the home page (will also have our login links)
+  // PROFILE SECTION =========================
+  app.get('/profile', isLoggedIn, function (req, res) {
+    db.collection('messages').find().toArray((err, result) => {
+      if (err) return console.log(err)
+      res.render('profile.ejs', {
 
-    // LOGOUT ==============================
-    app.get('/logout', function(req, res) {
-        req.logout(() => {
-          console.log('User has logged out!')
-        });
-        res.redirect('/');
-    });
-
-// message board routes ===============================================================
-
-    app.post('/messages', (req, res) => {
-      db.collection('messages').save({name: req.body.name, msg: req.body.msg, int: req.body.int, unpaid: true, thumbDown:0}, (err, result) => {
-        if (err) return console.log(err)
-        console.log('saved to database')
-        res.redirect('/profile')
+        user: req.user,
+        school: result
       })
     })
+  });
 
-    app.put('/messages', (req, res) => {
-      db.collection('messages')
-      .findOneAndUpdate({ _id: new ObjectId(req.body.id)}, [{
+  // School SECTION =========================
+  app.get('/school/:id', isLoggedIn, function (req, res) {
+    db.collection('messages').find().toArray((err, result) => {
+      if (err) return console.log(err)
+      res.render('school.ejs', {
+
+        user: req.user,
+        // key should match what the client side is
+        schoolId: req.params.id
+      })
+    })
+  });
+
+  // Saved School SECTION =========================
+  app.post('/saveSchool', isLoggedIn, async (req, res) => {
+
+    const schoolId = req.body.schoolId;
+    const userId = req.user._id;
+
+    try {
+
+      const existingSchool = await savedSchool.findOne({
+        schoolId: schoolId,
+        userId: userId
+      });
+
+      console.log(existingSchool);
+
+      if (existingSchool) {
+        await savedSchool.deleteOne({
+          schoolId: schoolId,
+          userId: userId
+        })
+        res.status(200).json({ isSaved: false });
+      } else {
+        await savedSchool.create({
+          schoolId: schoolId,
+          schoolName: req.body.schoolName,
+          schoolTotEnroll: req.body.schoolTotEnroll,
+    schoolRating: req.body.schoolRating,
+    address: {
+        street: req.body.street,
+        city: req.body.city,
+        state: req.body.state,
+        zip: req.body.zip
+    },
+          userId: userId
+        })
+        res.status(200).json({ isSaved: true });
+      }
+
+    } catch (error) {
+      console.error(error);
+      res.status(500).send('Error saving school');
+    }
+  });
+
+  // LOGOUT ==============================
+  app.get('/logout', function (req, res) {
+    req.logout(() => {
+      console.log('User has logged out!')
+    });
+    res.redirect('/');
+  });
+
+  // message board routes ===============================================================
+
+  app.post('/messages', (req, res) => {
+    db.collection('messages').save({ name: req.body.name, msg: req.body.msg, int: req.body.int, unpaid: true, thumbDown: 0 }, (err, result) => {
+      if (err) return console.log(err)
+      console.log('saved to database')
+      res.redirect('/profile')
+    })
+  })
+
+  app.put('/messages', (req, res) => {
+    db.collection('messages')
+      .findOneAndUpdate({ _id: new ObjectId(req.body.id) }, [{
         $set: {
           unpaid: { $not: ['$unpaid'] }
         }
       }], {
-        sort: {_id: -1},
+        sort: { _id: -1 },
         upsert: true
       }, (err, result) => {
         if (err) return res.send(err)
         res.send(result)
       })
+  })
+
+  //   app.put('/direction', (req, res) => {
+  //   db.collection('messages')
+  //   .findOneAndUpdate({name: req.body.name, msg: req.body.msg}, {
+  //     $set: {
+  //       thumbUp:req.body.thumbUp - 1
+  //     }
+  //   }, {
+  //     sort: {_id: -1},
+  //     upsert: true
+  //   }, (err, result) => {
+  //     if (err) return res.send(err)
+  //     res.send(result)
+  //   })
+  // })
+  app.delete('/messages', (req, res) => {
+    db.collection('messages').findOneAndDelete({ name: req.body.name, msg: req.body.msg }, (err, result) => {
+      if (err) return res.send(500, err)
+      res.send('Message deleted!')
     })
+  })
 
-    //   app.put('/direction', (req, res) => {
-    //   db.collection('messages')
-    //   .findOneAndUpdate({name: req.body.name, msg: req.body.msg}, {
-    //     $set: {
-    //       thumbUp:req.body.thumbUp - 1
-    //     }
-    //   }, {
-    //     sort: {_id: -1},
-    //     upsert: true
-    //   }, (err, result) => {
-    //     if (err) return res.send(err)
-    //     res.send(result)
-    //   })
-    // })
-    app.delete('/messages', (req, res) => {
-      db.collection('messages').findOneAndDelete({name: req.body.name, msg: req.body.msg}, (err, result) => {
-        if (err) return res.send(500, err)
-        res.send('Message deleted!')
-      })
-    })
+  // =============================================================================
+  // AUTHENTICATE (FIRST LOGIN) ==================================================
+  // =============================================================================
 
-// =============================================================================
-// AUTHENTICATE (FIRST LOGIN) ==================================================
-// =============================================================================
+  // locally --------------------------------
+  // LOGIN ===============================
+  // show the login form
+  app.get('/login', function (req, res) {
+    res.render('login.ejs', { message: req.flash('loginMessage') });
+  });
 
-    // locally --------------------------------
-        // LOGIN ===============================
-        // show the login form
-        app.get('/login', function(req, res) {
-            res.render('login.ejs', { message: req.flash('loginMessage') });
-        });
+  // process the login form
+  app.post('/login', passport.authenticate('local-login', {
+    successRedirect: '/profile', // redirect to the secure profile section
+    failureRedirect: '/login', // redirect back to the signup page if there is an error
+    failureFlash: true // allow flash messages
+  }));
 
-        // process the login form
-        app.post('/login', passport.authenticate('local-login', {
-            successRedirect : '/profile', // redirect to the secure profile section
-            failureRedirect : '/login', // redirect back to the signup page if there is an error
-            failureFlash : true // allow flash messages
-        }));
+  // SIGNUP =================================
+  // show the signup form
+  app.get('/signup', function (req, res) {
+    res.render('signup.ejs', { message: req.flash('signupMessage') });
+  });
 
-        // SIGNUP =================================
-        // show the signup form
-        app.get('/signup', function(req, res) {
-            res.render('signup.ejs', { message: req.flash('signupMessage') });
-        });
+  // process the signup form
+  app.post('/signup', passport.authenticate('local-signup', {
+    successRedirect: '/profile', // redirect to the secure profile section
+    failureRedirect: '/signup', // redirect back to the signup page if there is an error
+    failureFlash: true // allow flash messages
+  }));
 
-        // process the signup form
-        app.post('/signup', passport.authenticate('local-signup', {
-            successRedirect : '/profile', // redirect to the secure profile section
-            failureRedirect : '/signup', // redirect back to the signup page if there is an error
-            failureFlash : true // allow flash messages
-        }));
+  // =============================================================================
+  // UNLINK ACCOUNTS =============================================================
+  // =============================================================================
+  // used to unlink accounts. for social accounts, just remove the token
+  // for local account, remove email and password
+  // user account will stay active in case they want to reconnect in the future
 
-// =============================================================================
-// UNLINK ACCOUNTS =============================================================
-// =============================================================================
-// used to unlink accounts. for social accounts, just remove the token
-// for local account, remove email and password
-// user account will stay active in case they want to reconnect in the future
-
-    // local -----------------------------------
-    app.get('/unlink/local', isLoggedIn, function(req, res) {
-        var user            = req.user;
-        user.local.email    = undefined;
-        user.local.password = undefined;
-        user.save(function(err) {
-            res.redirect('/profile');
-        });
+  // local -----------------------------------
+  app.get('/unlink/local', isLoggedIn, function (req, res) {
+    var user = req.user;
+    user.local.email = undefined;
+    user.local.password = undefined;
+    user.save(function (err) {
+      res.redirect('/profile');
     });
+  });
 
 };
 
 // route middleware to ensure user is logged in
 function isLoggedIn(req, res, next) {
-    if (req.isAuthenticated())
-        return next();
+  if (req.isAuthenticated())
+    return next();
 
-    res.redirect('/');
+  res.redirect('/');
 }

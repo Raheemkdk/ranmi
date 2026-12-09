@@ -1,6 +1,6 @@
 const schoolInfo = document.querySelector('#schoolInfo')
 const schoolId = schoolInfo.dataset.id
-
+const saveButton = document.querySelector('#saveSchool');
 console.log(schoolId)
 // request to back end
 // Would need to declare some variables outside of the fecth to get what I want
