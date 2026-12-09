@@ -58,7 +58,7 @@ body{
 }
 main{
   padding: 150px;
-  height: 700px;
+  /* height: 700px; */
 
 h1{
   margin:0;
@@ -115,8 +115,8 @@ p{
     max-width: 500px;
   }
 }
-.guide:nth-child(2){
-  background-color:linear-gradient(rgb(190, 217, 235),rgb(190, 222, 190));
+.slang{
+  background:linear-gradient(rgb(190, 217, 235),rgb(190, 222, 190));
   padding-top:100px;
   .imgPic:nth-child(2){
     img{
@@ -124,8 +124,8 @@ p{
     }
   }
 }
-.guide:nth-child(3){
-  background-color:linear-gradient(rgb(190, 222, 190), lavender);
+.resource{
+  background:linear-gradient(rgb(190, 222, 190), lavender);
   .imgPic:nth-child(2){
     img{
       transform: rotate(-8deg)
@@ -141,25 +141,13 @@ background-color: red;
   
 }
 
-/* .slang{
-  h2, p{
-    margin:0
-  }
-  background-color: green;
-} */
-/* .resource{
-h2,p{
-    margin:0
-  }
-  background-color: pink;
-} */
-
 .demName{
     img{
       max-height: 60px;
     }
   }
 
+<<<<<<< HEAD
   /* .guide {
   position: relative;
   width: 250px;
@@ -258,3 +246,15 @@ h2,p{
   display: flex;
   justify-content: space-between;
 } */
+=======
+  /* Login Design */
+  .parentLogin{
+    margin-top:80px;
+  }
+  .login{
+    color:white;
+    background-color: rgba(0, 0, 0, .5);
+    width: 500px;
+    padding: 50px;
+  }
+>>>>>>> a0e84d2e759b42b95c627951b770b0b6eeb9844f
