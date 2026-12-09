@@ -1,0 +1,5489 @@
+[
+  {
+    "grade": "PK",
+    "subject": "Early Mathematics",
+    "subjectId": "early-mathematics",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Counting",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Count objects to 5",
+          "Match quantities"
+        ],
+        "description": "Focus: count objects to 5, match quantities."
+      },
+      {
+        "unit": 2,
+        "title": "Shapes and sorting",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Identify circles and squares",
+          "Sort by color and size"
+        ],
+        "description": "Focus: identify circles and squares, sort by color and size."
+      },
+      {
+        "unit": 3,
+        "title": "Numbers and patterns",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Count to 10",
+          "Copy repeating patterns"
+        ],
+        "description": "Focus: count to 10, copy repeating patterns."
+      },
+      {
+        "unit": 4,
+        "title": "Measurement",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Compare length and weight",
+          "Use positional words"
+        ],
+        "description": "Focus: compare length and weight, use positional words."
+      }
+    ]
+  },
+  {
+    "grade": "PK",
+    "subject": "Language and Literacy",
+    "subjectId": "language-and-literacy",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Listening and speaking",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Follow simple directions",
+          "Retell familiar events"
+        ],
+        "description": "Focus: follow simple directions, retell familiar events."
+      },
+      {
+        "unit": 2,
+        "title": "Sounds and letters",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Recognize own name",
+          "Hear rhyming words"
+        ],
+        "description": "Focus: recognize own name, hear rhyming words."
+      },
+      {
+        "unit": 3,
+        "title": "Books and storytelling",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Identify characters",
+          "Sequence picture stories"
+        ],
+        "description": "Focus: identify characters, sequence picture stories."
+      },
+      {
+        "unit": 4,
+        "title": "Early writing",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Draw to communicate",
+          "Practice letter-like marks"
+        ],
+        "description": "Focus: draw to communicate, practice letter-like marks."
+      }
+    ]
+  },
+  {
+    "grade": "PK",
+    "subject": "Science",
+    "subjectId": "science",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Exploring senses",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Observe textures",
+          "Identify sounds"
+        ],
+        "description": "Focus: observe textures, identify sounds."
+      },
+      {
+        "unit": 2,
+        "title": "Weather and seasons",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Describe daily weather",
+          "Notice seasonal changes"
+        ],
+        "description": "Focus: describe daily weather, notice seasonal changes."
+      },
+      {
+        "unit": 3,
+        "title": "Living things",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Identify plant parts",
+          "Compare animals"
+        ],
+        "description": "Focus: identify plant parts, compare animals."
+      },
+      {
+        "unit": 4,
+        "title": "Investigation",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Predict floating and sinking",
+          "Observe changes in water"
+        ],
+        "description": "Focus: predict floating and sinking, observe changes in water."
+      }
+    ]
+  },
+  {
+    "grade": "PK",
+    "subject": "Social and Emotional Learning",
+    "subjectId": "social-and-emotional-learning",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Classroom routines",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Take turns",
+          "Identify feelings"
+        ],
+        "description": "Focus: take turns, identify feelings."
+      },
+      {
+        "unit": 2,
+        "title": "Friendship",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Share materials",
+          "Ask for help"
+        ],
+        "description": "Focus: share materials, ask for help."
+      },
+      {
+        "unit": 3,
+        "title": "Self-regulation",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Practice calming strategies",
+          "Resolve simple conflicts"
+        ],
+        "description": "Focus: practice calming strategies, resolve simple conflicts."
+      },
+      {
+        "unit": 4,
+        "title": "Independence",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Complete routines",
+          "Work cooperatively"
+        ],
+        "description": "Focus: complete routines, work cooperatively."
+      }
+    ]
+  },
+  {
+    "grade": "PK",
+    "subject": "Physical Development",
+    "subjectId": "physical-development",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Movement",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Run and balance",
+          "Practice safe movement"
+        ],
+        "description": "Focus: run and balance, practice safe movement."
+      },
+      {
+        "unit": 2,
+        "title": "Fine motor skills",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Use crayons",
+          "Manipulate blocks"
+        ],
+        "description": "Focus: use crayons, manipulate blocks."
+      },
+      {
+        "unit": 3,
+        "title": "Coordination",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Throw and catch",
+          "Use child-safe scissors"
+        ],
+        "description": "Focus: throw and catch, use child-safe scissors."
+      },
+      {
+        "unit": 4,
+        "title": "Healthy habits",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Wash hands",
+          "Practice dressing skills"
+        ],
+        "description": "Focus: wash hands, practice dressing skills."
+      }
+    ]
+  },
+  {
+    "grade": "PK",
+    "subject": "Art and Music",
+    "subjectId": "art-and-music",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Colors and shapes",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Explore paint",
+          "Name colors"
+        ],
+        "description": "Focus: explore paint, name colors."
+      },
+      {
+        "unit": 2,
+        "title": "Music and rhythm",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Clap patterns",
+          "Sing songs"
+        ],
+        "description": "Focus: clap patterns, sing songs."
+      },
+      {
+        "unit": 3,
+        "title": "Creative play",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Use pretend play",
+          "Explore textures"
+        ],
+        "description": "Focus: use pretend play, explore textures."
+      },
+      {
+        "unit": 4,
+        "title": "Creative expression",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Make simple collages",
+          "Share artwork"
+        ],
+        "description": "Focus: make simple collages, share artwork."
+      }
+    ]
+  },
+  {
+    "grade": "PK",
+    "subject": "Physical Education and Health",
+    "subjectId": "physical-education-and-health",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Movement",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Practice running",
+          "Balance safely"
+        ],
+        "description": "Focus: practice running, balance safely."
+      },
+      {
+        "unit": 2,
+        "title": "Coordination",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Roll balls",
+          "Jump and land"
+        ],
+        "description": "Focus: roll balls, jump and land."
+      },
+      {
+        "unit": 3,
+        "title": "Play",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Follow movement games",
+          "Practice turn taking"
+        ],
+        "description": "Focus: follow movement games, practice turn taking."
+      },
+      {
+        "unit": 4,
+        "title": "Health",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Wash hands",
+          "Recognize healthy routines"
+        ],
+        "description": "Focus: wash hands, recognize healthy routines."
+      }
+    ]
+  },
+  {
+    "grade": "K",
+    "subject": "Mathematics",
+    "subjectId": "mathematics",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Numbers to 10",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Count objects",
+          "Compare quantities"
+        ],
+        "description": "Focus: count objects, compare quantities."
+      },
+      {
+        "unit": 2,
+        "title": "Numbers to 20",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Write numerals",
+          "Compose and decompose 10"
+        ],
+        "description": "Focus: write numerals, compose and decompose 10."
+      },
+      {
+        "unit": 3,
+        "title": "Addition and subtraction",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Model joining and separating",
+          "Solve within 10"
+        ],
+        "description": "Focus: model joining and separating, solve within 10."
+      },
+      {
+        "unit": 4,
+        "title": "Shapes and measurement",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Identify 2D and 3D shapes",
+          "Compare measurable attributes"
+        ],
+        "description": "Focus: identify 2D and 3D shapes, compare measurable attributes."
+      }
+    ]
+  },
+  {
+    "grade": "K",
+    "subject": "English Language Arts",
+    "subjectId": "english-language-arts",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Print and sounds",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Recognize letters",
+          "Hear initial sounds"
+        ],
+        "description": "Focus: recognize letters, hear initial sounds."
+      },
+      {
+        "unit": 2,
+        "title": "Phonics",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Blend simple sounds",
+          "Read basic sight words"
+        ],
+        "description": "Focus: blend simple sounds, read basic sight words."
+      },
+      {
+        "unit": 3,
+        "title": "Reading and writing",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Retell stories",
+          "Write simple sentences"
+        ],
+        "description": "Focus: retell stories, write simple sentences."
+      },
+      {
+        "unit": 4,
+        "title": "Comprehension",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Identify key details",
+          "Share opinions with reasons"
+        ],
+        "description": "Focus: identify key details, share opinions with reasons."
+      }
+    ]
+  },
+  {
+    "grade": "K",
+    "subject": "Science",
+    "subjectId": "science",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Weather",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Observe sunlight",
+          "Record weather"
+        ],
+        "description": "Focus: observe sunlight, record weather."
+      },
+      {
+        "unit": 2,
+        "title": "Forces",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Explore pushes and pulls",
+          "Compare motion"
+        ],
+        "description": "Focus: explore pushes and pulls, compare motion."
+      },
+      {
+        "unit": 3,
+        "title": "Plants and animals",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Identify basic needs",
+          "Observe growth"
+        ],
+        "description": "Focus: identify basic needs, observe growth."
+      },
+      {
+        "unit": 4,
+        "title": "Environment",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Describe habitats",
+          "Reduce waste"
+        ],
+        "description": "Focus: describe habitats, reduce waste."
+      }
+    ]
+  },
+  {
+    "grade": "K",
+    "subject": "Social Studies",
+    "subjectId": "social-studies",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Self and school",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Follow classroom rules",
+          "Describe responsibilities"
+        ],
+        "description": "Focus: follow classroom rules, describe responsibilities."
+      },
+      {
+        "unit": 2,
+        "title": "Families and traditions",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Compare family customs",
+          "Recognize celebrations"
+        ],
+        "description": "Focus: compare family customs, recognize celebrations."
+      },
+      {
+        "unit": 3,
+        "title": "Community",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Identify community helpers",
+          "Use simple maps"
+        ],
+        "description": "Focus: identify community helpers, use simple maps."
+      },
+      {
+        "unit": 4,
+        "title": "Citizenship",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Practice fairness",
+          "Distinguish needs and wants"
+        ],
+        "description": "Focus: practice fairness, distinguish needs and wants."
+      }
+    ]
+  },
+  {
+    "grade": "K",
+    "subject": "Art and Music",
+    "subjectId": "art-and-music",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Art elements",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Identify lines",
+          "Mix colors"
+        ],
+        "description": "Focus: identify lines, mix colors."
+      },
+      {
+        "unit": 2,
+        "title": "Music",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Keep a steady beat",
+          "Sing simple songs"
+        ],
+        "description": "Focus: keep a steady beat, sing simple songs."
+      },
+      {
+        "unit": 3,
+        "title": "Crafts",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Cut and arrange shapes",
+          "Explore textures"
+        ],
+        "description": "Focus: cut and arrange shapes, explore textures."
+      },
+      {
+        "unit": 4,
+        "title": "Performance",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Move to music",
+          "Describe artwork"
+        ],
+        "description": "Focus: move to music, describe artwork."
+      }
+    ]
+  },
+  {
+    "grade": "K",
+    "subject": "Physical Education and Health",
+    "subjectId": "physical-education-and-health",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Movement",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Hop and skip",
+          "Balance"
+        ],
+        "description": "Focus: hop and skip, balance."
+      },
+      {
+        "unit": 2,
+        "title": "Object control",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Roll and catch",
+          "Kick safely"
+        ],
+        "description": "Focus: roll and catch, kick safely."
+      },
+      {
+        "unit": 3,
+        "title": "Games",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Follow rules",
+          "Cooperate"
+        ],
+        "description": "Focus: follow rules, cooperate."
+      },
+      {
+        "unit": 4,
+        "title": "Health",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Practice hygiene",
+          "Identify healthy habits"
+        ],
+        "description": "Focus: practice hygiene, identify healthy habits."
+      }
+    ]
+  },
+  {
+    "grade": "1",
+    "subject": "Mathematics",
+    "subjectId": "mathematics",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Addition and subtraction",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Solve within 20",
+          "Use number bonds"
+        ],
+        "description": "Focus: solve within 20, use number bonds."
+      },
+      {
+        "unit": 2,
+        "title": "Place value",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Count to 120",
+          "Group tens and ones"
+        ],
+        "description": "Focus: count to 120, group tens and ones."
+      },
+      {
+        "unit": 3,
+        "title": "Operations",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Add within 100",
+          "Solve word problems"
+        ],
+        "description": "Focus: add within 100, solve word problems."
+      },
+      {
+        "unit": 4,
+        "title": "Measurement and geometry",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Tell time to half hour",
+          "Partition shapes into halves and fourths"
+        ],
+        "description": "Focus: tell time to half hour, partition shapes into halves and fourths."
+      }
+    ]
+  },
+  {
+    "grade": "1",
+    "subject": "English Language Arts",
+    "subjectId": "english-language-arts",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Phonics",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Decode short vowels",
+          "Read consonant blends"
+        ],
+        "description": "Focus: decode short vowels, read consonant blends."
+      },
+      {
+        "unit": 2,
+        "title": "Fluency",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Read vowel teams",
+          "Retell stories"
+        ],
+        "description": "Focus: read vowel teams, retell stories."
+      },
+      {
+        "unit": 3,
+        "title": "Informational reading",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Identify main topic",
+          "Write explanatory sentences"
+        ],
+        "description": "Focus: identify main topic, write explanatory sentences."
+      },
+      {
+        "unit": 4,
+        "title": "Writing",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Compose narratives",
+          "Revise opinion writing"
+        ],
+        "description": "Focus: compose narratives, revise opinion writing."
+      }
+    ]
+  },
+  {
+    "grade": "1",
+    "subject": "Science",
+    "subjectId": "science",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Light and sound",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Explore vibration",
+          "Test shadows"
+        ],
+        "description": "Focus: explore vibration, test shadows."
+      },
+      {
+        "unit": 2,
+        "title": "Sky patterns",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Observe sun and moon",
+          "Compare daylight"
+        ],
+        "description": "Focus: observe sun and moon, compare daylight."
+      },
+      {
+        "unit": 3,
+        "title": "Organisms",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Compare young and adult animals",
+          "Identify plant needs"
+        ],
+        "description": "Focus: compare young and adult animals, identify plant needs."
+      },
+      {
+        "unit": 4,
+        "title": "Engineering",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Model a solution",
+          "Test and improve designs"
+        ],
+        "description": "Focus: model a solution, test and improve designs."
+      }
+    ]
+  },
+  {
+    "grade": "1",
+    "subject": "Social Studies",
+    "subjectId": "social-studies",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Community rules",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Explain fairness",
+          "Identify leaders"
+        ],
+        "description": "Focus: explain fairness, identify leaders."
+      },
+      {
+        "unit": 2,
+        "title": "Geography",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Read map symbols",
+          "Locate land and water"
+        ],
+        "description": "Focus: read map symbols, locate land and water."
+      },
+      {
+        "unit": 3,
+        "title": "History",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Sequence past and present",
+          "Explore traditions"
+        ],
+        "description": "Focus: sequence past and present, explore traditions."
+      },
+      {
+        "unit": 4,
+        "title": "Economics",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Identify goods and services",
+          "Explain saving"
+        ],
+        "description": "Focus: identify goods and services, explain saving."
+      }
+    ]
+  },
+  {
+    "grade": "1",
+    "subject": "Art and Music",
+    "subjectId": "art-and-music",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Drawing",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Use lines and shapes",
+          "Explore color"
+        ],
+        "description": "Focus: use lines and shapes, explore color."
+      },
+      {
+        "unit": 2,
+        "title": "Music",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Match pitch",
+          "Clap rhythms"
+        ],
+        "description": "Focus: match pitch, clap rhythms."
+      },
+      {
+        "unit": 3,
+        "title": "Design",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Create patterns",
+          "Use collage"
+        ],
+        "description": "Focus: create patterns, use collage."
+      },
+      {
+        "unit": 4,
+        "title": "Performance",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Sing with a group",
+          "Explain creative choices"
+        ],
+        "description": "Focus: sing with a group, explain creative choices."
+      }
+    ]
+  },
+  {
+    "grade": "1",
+    "subject": "Physical Education and Health",
+    "subjectId": "physical-education-and-health",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Movement",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Develop locomotor skills",
+          "Balance"
+        ],
+        "description": "Focus: develop locomotor skills, balance."
+      },
+      {
+        "unit": 2,
+        "title": "Object control",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Throw and catch",
+          "Dribble"
+        ],
+        "description": "Focus: throw and catch, dribble."
+      },
+      {
+        "unit": 3,
+        "title": "Games",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Practice teamwork",
+          "Follow rules"
+        ],
+        "description": "Focus: practice teamwork, follow rules."
+      },
+      {
+        "unit": 4,
+        "title": "Health",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Identify food groups",
+          "Practice personal safety"
+        ],
+        "description": "Focus: identify food groups, practice personal safety."
+      }
+    ]
+  },
+  {
+    "grade": "2",
+    "subject": "Mathematics",
+    "subjectId": "mathematics",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Place value",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Read numbers to 1000",
+          "Compare three-digit numbers"
+        ],
+        "description": "Focus: read numbers to 1000, compare three-digit numbers."
+      },
+      {
+        "unit": 2,
+        "title": "Addition and subtraction",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Regroup within 100",
+          "Solve two-step problems"
+        ],
+        "description": "Focus: regroup within 100, solve two-step problems."
+      },
+      {
+        "unit": 3,
+        "title": "Measurement and data",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Measure length",
+          "Read clocks and money"
+        ],
+        "description": "Focus: measure length, read clocks and money."
+      },
+      {
+        "unit": 4,
+        "title": "Geometry",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Partition rectangles",
+          "Use arrays as repeated addition"
+        ],
+        "description": "Focus: partition rectangles, use arrays as repeated addition."
+      }
+    ]
+  },
+  {
+    "grade": "2",
+    "subject": "English Language Arts",
+    "subjectId": "english-language-arts",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Word analysis",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Decode multisyllable words",
+          "Read fluently"
+        ],
+        "description": "Focus: decode multisyllable words, read fluently."
+      },
+      {
+        "unit": 2,
+        "title": "Story comprehension",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Describe characters",
+          "Identify central messages"
+        ],
+        "description": "Focus: describe characters, identify central messages."
+      },
+      {
+        "unit": 3,
+        "title": "Informational texts",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Use text features",
+          "Compare sources"
+        ],
+        "description": "Focus: use text features, compare sources."
+      },
+      {
+        "unit": 4,
+        "title": "Writing",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Write narratives and opinions",
+          "Edit punctuation"
+        ],
+        "description": "Focus: write narratives and opinions, edit punctuation."
+      }
+    ]
+  },
+  {
+    "grade": "2",
+    "subject": "Science",
+    "subjectId": "science",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Matter",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Classify solids and liquids",
+          "Test material properties"
+        ],
+        "description": "Focus: classify solids and liquids, test material properties."
+      },
+      {
+        "unit": 2,
+        "title": "Earth changes",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Model erosion",
+          "Identify landforms"
+        ],
+        "description": "Focus: model erosion, identify landforms."
+      },
+      {
+        "unit": 3,
+        "title": "Habitats",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Compare biodiversity",
+          "Observe plant growth"
+        ],
+        "description": "Focus: compare biodiversity, observe plant growth."
+      },
+      {
+        "unit": 4,
+        "title": "Engineering",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Select materials",
+          "Test solutions"
+        ],
+        "description": "Focus: select materials, test solutions."
+      }
+    ]
+  },
+  {
+    "grade": "2",
+    "subject": "Social Studies",
+    "subjectId": "social-studies",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Neighborhoods",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Compare urban and rural places",
+          "Use maps"
+        ],
+        "description": "Focus: compare urban and rural places, use maps."
+      },
+      {
+        "unit": 2,
+        "title": "History",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Interpret timelines",
+          "Compare historical sources"
+        ],
+        "description": "Focus: interpret timelines, compare historical sources."
+      },
+      {
+        "unit": 3,
+        "title": "Government",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Explain local rules",
+          "Identify public services"
+        ],
+        "description": "Focus: explain local rules, identify public services."
+      },
+      {
+        "unit": 4,
+        "title": "Economics",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Distinguish producers and consumers",
+          "Make spending choices"
+        ],
+        "description": "Focus: distinguish producers and consumers, make spending choices."
+      }
+    ]
+  },
+  {
+    "grade": "2",
+    "subject": "Art and Music",
+    "subjectId": "art-and-music",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Visual art",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Explore symmetry",
+          "Mix secondary colors"
+        ],
+        "description": "Focus: explore symmetry, mix secondary colors."
+      },
+      {
+        "unit": 2,
+        "title": "Music",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Read simple rhythm symbols",
+          "Compare tempos"
+        ],
+        "description": "Focus: read simple rhythm symbols, compare tempos."
+      },
+      {
+        "unit": 3,
+        "title": "Craft",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Create prints",
+          "Build forms"
+        ],
+        "description": "Focus: create prints, build forms."
+      },
+      {
+        "unit": 4,
+        "title": "Presentation",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Perform a song",
+          "Describe artistic details"
+        ],
+        "description": "Focus: perform a song, describe artistic details."
+      }
+    ]
+  },
+  {
+    "grade": "2",
+    "subject": "Physical Education and Health",
+    "subjectId": "physical-education-and-health",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Movement",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Combine movements",
+          "Practice agility"
+        ],
+        "description": "Focus: combine movements, practice agility."
+      },
+      {
+        "unit": 2,
+        "title": "Object control",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Strike and kick",
+          "Catch accurately"
+        ],
+        "description": "Focus: strike and kick, catch accurately."
+      },
+      {
+        "unit": 3,
+        "title": "Games",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Use simple strategies",
+          "Cooperate"
+        ],
+        "description": "Focus: use simple strategies, cooperate."
+      },
+      {
+        "unit": 4,
+        "title": "Health",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Explain hygiene",
+          "Recognize emotions"
+        ],
+        "description": "Focus: explain hygiene, recognize emotions."
+      }
+    ]
+  },
+  {
+    "grade": "3",
+    "subject": "Mathematics",
+    "subjectId": "mathematics",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Multiplication and division",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Use arrays",
+          "Solve within 100"
+        ],
+        "description": "Focus: use arrays, solve within 100."
+      },
+      {
+        "unit": 2,
+        "title": "Fractions",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Represent unit fractions",
+          "Compare fractions"
+        ],
+        "description": "Focus: represent unit fractions, compare fractions."
+      },
+      {
+        "unit": 3,
+        "title": "Operations and area",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Round numbers",
+          "Find rectangle area"
+        ],
+        "description": "Focus: round numbers, find rectangle area."
+      },
+      {
+        "unit": 4,
+        "title": "Measurement and geometry",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Read graphs",
+          "Classify quadrilaterals"
+        ],
+        "description": "Focus: read graphs, classify quadrilaterals."
+      }
+    ]
+  },
+  {
+    "grade": "3",
+    "subject": "English Language Arts",
+    "subjectId": "english-language-arts",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Reading strategies",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Refer to text details",
+          "Determine main idea"
+        ],
+        "description": "Focus: refer to text details, determine main idea."
+      },
+      {
+        "unit": 2,
+        "title": "Literature",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Explain character motivations",
+          "Interpret figurative language"
+        ],
+        "description": "Focus: explain character motivations, interpret figurative language."
+      },
+      {
+        "unit": 3,
+        "title": "Research",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Take notes",
+          "Write informative paragraphs"
+        ],
+        "description": "Focus: take notes, write informative paragraphs."
+      },
+      {
+        "unit": 4,
+        "title": "Writing",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Develop narratives",
+          "Support opinions with reasons"
+        ],
+        "description": "Focus: develop narratives, support opinions with reasons."
+      }
+    ]
+  },
+  {
+    "grade": "3",
+    "subject": "Science",
+    "subjectId": "science",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Forces and motion",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Investigate magnets",
+          "Compare balanced forces"
+        ],
+        "description": "Focus: investigate magnets, compare balanced forces."
+      },
+      {
+        "unit": 2,
+        "title": "Weather and climate",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Graph weather data",
+          "Compare climates"
+        ],
+        "description": "Focus: graph weather data, compare climates."
+      },
+      {
+        "unit": 3,
+        "title": "Life cycles",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Compare life cycles",
+          "Explain inherited traits"
+        ],
+        "description": "Focus: compare life cycles, explain inherited traits."
+      },
+      {
+        "unit": 4,
+        "title": "Adaptation",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Analyze habitat needs",
+          "Examine fossils"
+        ],
+        "description": "Focus: analyze habitat needs, examine fossils."
+      }
+    ]
+  },
+  {
+    "grade": "3",
+    "subject": "Social Studies",
+    "subjectId": "social-studies",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Geography",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Use map scales and legends",
+          "Identify regions"
+        ],
+        "description": "Focus: use map scales and legends, identify regions."
+      },
+      {
+        "unit": 2,
+        "title": "Communities and history",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Compare primary sources",
+          "Study local history"
+        ],
+        "description": "Focus: compare primary sources, study local history."
+      },
+      {
+        "unit": 3,
+        "title": "Government",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Explain branches of government",
+          "Describe civic participation"
+        ],
+        "description": "Focus: explain branches of government, describe civic participation."
+      },
+      {
+        "unit": 4,
+        "title": "Economics",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Explain scarcity",
+          "Compare trade and resources"
+        ],
+        "description": "Focus: explain scarcity, compare trade and resources."
+      }
+    ]
+  },
+  {
+    "grade": "3",
+    "subject": "Art and Music",
+    "subjectId": "art-and-music",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Art techniques",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Explore perspective",
+          "Use texture"
+        ],
+        "description": "Focus: explore perspective, use texture."
+      },
+      {
+        "unit": 2,
+        "title": "Music",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Read basic notation",
+          "Identify instrument families"
+        ],
+        "description": "Focus: read basic notation, identify instrument families."
+      },
+      {
+        "unit": 3,
+        "title": "Design",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Plan a composition",
+          "Create sculpture"
+        ],
+        "description": "Focus: plan a composition, create sculpture."
+      },
+      {
+        "unit": 4,
+        "title": "Performance",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Practice ensemble skills",
+          "Discuss artistic meaning"
+        ],
+        "description": "Focus: practice ensemble skills, discuss artistic meaning."
+      }
+    ]
+  },
+  {
+    "grade": "3",
+    "subject": "Physical Education and Health",
+    "subjectId": "physical-education-and-health",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Fitness",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Practice endurance",
+          "Measure effort"
+        ],
+        "description": "Focus: practice endurance, measure effort."
+      },
+      {
+        "unit": 2,
+        "title": "Sports skills",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Pass and receive",
+          "Practice coordination"
+        ],
+        "description": "Focus: pass and receive, practice coordination."
+      },
+      {
+        "unit": 3,
+        "title": "Team games",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Use fair play",
+          "Apply strategies"
+        ],
+        "description": "Focus: use fair play, apply strategies."
+      },
+      {
+        "unit": 4,
+        "title": "Health",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Explain nutrition",
+          "Practice injury prevention"
+        ],
+        "description": "Focus: explain nutrition, practice injury prevention."
+      }
+    ]
+  },
+  {
+    "grade": "4",
+    "subject": "Mathematics",
+    "subjectId": "mathematics",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Whole numbers",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Compare large numbers",
+          "Multiply multi-digit numbers"
+        ],
+        "description": "Focus: compare large numbers, multiply multi-digit numbers."
+      },
+      {
+        "unit": 2,
+        "title": "Division and factors",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Find factors",
+          "Divide with remainders"
+        ],
+        "description": "Focus: find factors, divide with remainders."
+      },
+      {
+        "unit": 3,
+        "title": "Fractions and decimals",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Add like-denominator fractions",
+          "Relate tenths and hundredths"
+        ],
+        "description": "Focus: add like-denominator fractions, relate tenths and hundredths."
+      },
+      {
+        "unit": 4,
+        "title": "Geometry and measurement",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Measure angles",
+          "Classify lines and shapes"
+        ],
+        "description": "Focus: measure angles, classify lines and shapes."
+      }
+    ]
+  },
+  {
+    "grade": "4",
+    "subject": "English Language Arts",
+    "subjectId": "english-language-arts",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Literature",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Infer themes",
+          "Summarize passages"
+        ],
+        "description": "Focus: infer themes, summarize passages."
+      },
+      {
+        "unit": 2,
+        "title": "Informational reading",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Explain text structure",
+          "Interpret evidence"
+        ],
+        "description": "Focus: explain text structure, interpret evidence."
+      },
+      {
+        "unit": 3,
+        "title": "Research and writing",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Organize information",
+          "Cite sources"
+        ],
+        "description": "Focus: organize information, cite sources."
+      },
+      {
+        "unit": 4,
+        "title": "Communication",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Write persuasive essays",
+          "Present findings"
+        ],
+        "description": "Focus: write persuasive essays, present findings."
+      }
+    ]
+  },
+  {
+    "grade": "4",
+    "subject": "Science",
+    "subjectId": "science",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Energy",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Describe energy transfer",
+          "Investigate collisions"
+        ],
+        "description": "Focus: describe energy transfer, investigate collisions."
+      },
+      {
+        "unit": 2,
+        "title": "Waves",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Model wave patterns",
+          "Explore light"
+        ],
+        "description": "Focus: model wave patterns, explore light."
+      },
+      {
+        "unit": 3,
+        "title": "Earth processes",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Examine rocks",
+          "Model erosion"
+        ],
+        "description": "Focus: examine rocks, model erosion."
+      },
+      {
+        "unit": 4,
+        "title": "Organisms",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Explain structure and function",
+          "Explore sensory responses"
+        ],
+        "description": "Focus: explain structure and function, explore sensory responses."
+      }
+    ]
+  },
+  {
+    "grade": "4",
+    "subject": "Social Studies",
+    "subjectId": "social-studies",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "State geography",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Identify regions and resources",
+          "Read thematic maps"
+        ],
+        "description": "Focus: identify regions and resources, read thematic maps."
+      },
+      {
+        "unit": 2,
+        "title": "State history",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Study Indigenous histories",
+          "Examine settlement"
+        ],
+        "description": "Focus: study Indigenous histories, examine settlement."
+      },
+      {
+        "unit": 3,
+        "title": "Government",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Compare state and local government",
+          "Explain rights"
+        ],
+        "description": "Focus: compare state and local government, explain rights."
+      },
+      {
+        "unit": 4,
+        "title": "Economics",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Analyze regional industries",
+          "Explain trade"
+        ],
+        "description": "Focus: analyze regional industries, explain trade."
+      }
+    ]
+  },
+  {
+    "grade": "4",
+    "subject": "Art and Music",
+    "subjectId": "art-and-music",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Visual composition",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Use value and contrast",
+          "Explore proportion"
+        ],
+        "description": "Focus: use value and contrast, explore proportion."
+      },
+      {
+        "unit": 2,
+        "title": "Music",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Read rhythmic patterns",
+          "Identify musical form"
+        ],
+        "description": "Focus: read rhythmic patterns, identify musical form."
+      },
+      {
+        "unit": 3,
+        "title": "Art history",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Compare artistic traditions",
+          "Create inspired designs"
+        ],
+        "description": "Focus: compare artistic traditions, create inspired designs."
+      },
+      {
+        "unit": 4,
+        "title": "Performance",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Rehearse ensemble pieces",
+          "Critique artwork"
+        ],
+        "description": "Focus: rehearse ensemble pieces, critique artwork."
+      }
+    ]
+  },
+  {
+    "grade": "4",
+    "subject": "Physical Education and Health",
+    "subjectId": "physical-education-and-health",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Fitness",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Develop strength and flexibility",
+          "Set activity goals"
+        ],
+        "description": "Focus: develop strength and flexibility, set activity goals."
+      },
+      {
+        "unit": 2,
+        "title": "Sports skills",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Practice striking",
+          "Develop ball control"
+        ],
+        "description": "Focus: practice striking, develop ball control."
+      },
+      {
+        "unit": 3,
+        "title": "Team games",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Use tactics",
+          "Resolve conflicts"
+        ],
+        "description": "Focus: use tactics, resolve conflicts."
+      },
+      {
+        "unit": 4,
+        "title": "Health",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Explain body care",
+          "Identify safe choices"
+        ],
+        "description": "Focus: explain body care, identify safe choices."
+      }
+    ]
+  },
+  {
+    "grade": "5",
+    "subject": "Mathematics",
+    "subjectId": "mathematics",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Place value and decimals",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Read and round decimals",
+          "Compute with decimals"
+        ],
+        "description": "Focus: read and round decimals, compute with decimals."
+      },
+      {
+        "unit": 2,
+        "title": "Fraction operations",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Add unlike fractions",
+          "Multiply fractions"
+        ],
+        "description": "Focus: add unlike fractions, multiply fractions."
+      },
+      {
+        "unit": 3,
+        "title": "Volume and division",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Calculate rectangular prism volume",
+          "Divide whole numbers"
+        ],
+        "description": "Focus: calculate rectangular prism volume, divide whole numbers."
+      },
+      {
+        "unit": 4,
+        "title": "Coordinate geometry",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Plot points",
+          "Analyze numerical patterns"
+        ],
+        "description": "Focus: plot points, analyze numerical patterns."
+      }
+    ]
+  },
+  {
+    "grade": "5",
+    "subject": "English Language Arts",
+    "subjectId": "english-language-arts",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Reading analysis",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Quote accurately",
+          "Compare themes"
+        ],
+        "description": "Focus: quote accurately, compare themes."
+      },
+      {
+        "unit": 2,
+        "title": "Nonfiction",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Analyze multiple accounts",
+          "Evaluate reasons and evidence"
+        ],
+        "description": "Focus: analyze multiple accounts, evaluate reasons and evidence."
+      },
+      {
+        "unit": 3,
+        "title": "Research writing",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Integrate sources",
+          "Develop informative essays"
+        ],
+        "description": "Focus: integrate sources, develop informative essays."
+      },
+      {
+        "unit": 4,
+        "title": "Argument and narrative",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Support claims",
+          "Revise for clarity"
+        ],
+        "description": "Focus: support claims, revise for clarity."
+      }
+    ]
+  },
+  {
+    "grade": "5",
+    "subject": "Science",
+    "subjectId": "science",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Matter",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Model particles",
+          "Investigate conservation of mass"
+        ],
+        "description": "Focus: model particles, investigate conservation of mass."
+      },
+      {
+        "unit": 2,
+        "title": "Ecosystems",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Trace food webs",
+          "Explain matter cycling"
+        ],
+        "description": "Focus: trace food webs, explain matter cycling."
+      },
+      {
+        "unit": 3,
+        "title": "Earth systems",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Model water cycling",
+          "Compare Earth spheres"
+        ],
+        "description": "Focus: model water cycling, compare Earth spheres."
+      },
+      {
+        "unit": 4,
+        "title": "Space",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Explain apparent star brightness",
+          "Model day and night"
+        ],
+        "description": "Focus: explain apparent star brightness, model day and night."
+      }
+    ]
+  },
+  {
+    "grade": "5",
+    "subject": "Social Studies",
+    "subjectId": "social-studies",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Early Americas",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Study Indigenous societies",
+          "Analyze exploration"
+        ],
+        "description": "Focus: study Indigenous societies, analyze exploration."
+      },
+      {
+        "unit": 2,
+        "title": "Colonial America",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Compare colonies",
+          "Examine forced labor"
+        ],
+        "description": "Focus: compare colonies, examine forced labor."
+      },
+      {
+        "unit": 3,
+        "title": "American Revolution",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Analyze causes",
+          "Study independence"
+        ],
+        "description": "Focus: analyze causes, study independence."
+      },
+      {
+        "unit": 4,
+        "title": "Founding government",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Examine Constitution",
+          "Describe civic rights"
+        ],
+        "description": "Focus: examine Constitution, describe civic rights."
+      }
+    ]
+  },
+  {
+    "grade": "5",
+    "subject": "Art and Music",
+    "subjectId": "art-and-music",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Visual design",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Apply balance",
+          "Use perspective"
+        ],
+        "description": "Focus: apply balance, use perspective."
+      },
+      {
+        "unit": 2,
+        "title": "Music",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Read melodies",
+          "Compare genres"
+        ],
+        "description": "Focus: read melodies, compare genres."
+      },
+      {
+        "unit": 3,
+        "title": "Creative projects",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Plan mixed media",
+          "Revise designs"
+        ],
+        "description": "Focus: plan mixed media, revise designs."
+      },
+      {
+        "unit": 4,
+        "title": "Performance",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Present original work",
+          "Reflect on technique"
+        ],
+        "description": "Focus: present original work, reflect on technique."
+      }
+    ]
+  },
+  {
+    "grade": "5",
+    "subject": "Physical Education and Health",
+    "subjectId": "physical-education-and-health",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Fitness",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Track endurance",
+          "Set goals"
+        ],
+        "description": "Focus: track endurance, set goals."
+      },
+      {
+        "unit": 2,
+        "title": "Sports skills",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Combine movement skills",
+          "Practice team strategies"
+        ],
+        "description": "Focus: combine movement skills, practice team strategies."
+      },
+      {
+        "unit": 3,
+        "title": "Health",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Discuss puberty appropriately",
+          "Explain nutrition"
+        ],
+        "description": "Focus: discuss puberty appropriately, explain nutrition."
+      },
+      {
+        "unit": 4,
+        "title": "Wellness",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Practice stress management",
+          "Plan physical activity"
+        ],
+        "description": "Focus: practice stress management, plan physical activity."
+      }
+    ]
+  },
+  {
+    "grade": "6",
+    "subject": "Mathematics",
+    "subjectId": "mathematics",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Ratios and arithmetic",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Use unit rates",
+          "Divide fractions"
+        ],
+        "description": "Focus: use unit rates, divide fractions."
+      },
+      {
+        "unit": 2,
+        "title": "Number systems",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Compute with decimals",
+          "Order rational numbers"
+        ],
+        "description": "Focus: compute with decimals, order rational numbers."
+      },
+      {
+        "unit": 3,
+        "title": "Expressions and equations",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Evaluate expressions",
+          "Solve one-variable equations"
+        ],
+        "description": "Focus: evaluate expressions, solve one-variable equations."
+      },
+      {
+        "unit": 4,
+        "title": "Geometry and statistics",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Find surface area and volume",
+          "Describe distributions"
+        ],
+        "description": "Focus: find surface area and volume, describe distributions."
+      }
+    ]
+  },
+  {
+    "grade": "6",
+    "subject": "English Language Arts",
+    "subjectId": "english-language-arts",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Literature",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Identify theme",
+          "Cite textual evidence"
+        ],
+        "description": "Focus: identify theme, cite textual evidence."
+      },
+      {
+        "unit": 2,
+        "title": "Informational reading",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Analyze central ideas",
+          "Compare text structures"
+        ],
+        "description": "Focus: analyze central ideas, compare text structures."
+      },
+      {
+        "unit": 3,
+        "title": "Argument and research",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Evaluate claims",
+          "Write evidence-based arguments"
+        ],
+        "description": "Focus: evaluate claims, write evidence-based arguments."
+      },
+      {
+        "unit": 4,
+        "title": "Narrative and presentation",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Develop point of view",
+          "Present research"
+        ],
+        "description": "Focus: develop point of view, present research."
+      }
+    ]
+  },
+  {
+    "grade": "6",
+    "subject": "Science",
+    "subjectId": "science",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Earth systems",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Model rock cycle",
+          "Explain plate tectonics"
+        ],
+        "description": "Focus: model rock cycle, explain plate tectonics."
+      },
+      {
+        "unit": 2,
+        "title": "Weather and water",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Analyze water cycle",
+          "Explain weather patterns"
+        ],
+        "description": "Focus: analyze water cycle, explain weather patterns."
+      },
+      {
+        "unit": 3,
+        "title": "Space systems",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Model Earth-Moon-Sun",
+          "Explain seasons"
+        ],
+        "description": "Focus: model Earth-Moon-Sun, explain seasons."
+      },
+      {
+        "unit": 4,
+        "title": "Human impacts",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Analyze natural hazards",
+          "Evaluate resource use"
+        ],
+        "description": "Focus: analyze natural hazards, evaluate resource use."
+      }
+    ]
+  },
+  {
+    "grade": "6",
+    "subject": "Social Studies",
+    "subjectId": "social-studies",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Early civilizations",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Study Mesopotamia",
+          "Explain agriculture"
+        ],
+        "description": "Focus: study Mesopotamia, explain agriculture."
+      },
+      {
+        "unit": 2,
+        "title": "Ancient societies",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Compare Egypt and Indus Valley",
+          "Study ancient China"
+        ],
+        "description": "Focus: compare Egypt and Indus Valley, study ancient China."
+      },
+      {
+        "unit": 3,
+        "title": "Classical civilizations",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Analyze Greece and Rome",
+          "Compare political systems"
+        ],
+        "description": "Focus: analyze Greece and Rome, compare political systems."
+      },
+      {
+        "unit": 4,
+        "title": "World connections",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Trace trade routes",
+          "Compare cultural exchange"
+        ],
+        "description": "Focus: trace trade routes, compare cultural exchange."
+      }
+    ]
+  },
+  {
+    "grade": "6",
+    "subject": "Art and Music",
+    "subjectId": "art-and-music",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Art foundations",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Apply design principles",
+          "Practice observational drawing"
+        ],
+        "description": "Focus: apply design principles, practice observational drawing."
+      },
+      {
+        "unit": 2,
+        "title": "Music",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Read notation",
+          "Develop ensemble skills"
+        ],
+        "description": "Focus: read notation, develop ensemble skills."
+      },
+      {
+        "unit": 3,
+        "title": "Creative media",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Explore sculpture",
+          "Use digital design"
+        ],
+        "description": "Focus: explore sculpture, use digital design."
+      },
+      {
+        "unit": 4,
+        "title": "Portfolio",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Revise artwork",
+          "Present creative work"
+        ],
+        "description": "Focus: revise artwork, present creative work."
+      }
+    ]
+  },
+  {
+    "grade": "6",
+    "subject": "Physical Education and Health",
+    "subjectId": "physical-education-and-health",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Fitness",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Identify fitness components",
+          "Set goals"
+        ],
+        "description": "Focus: identify fitness components, set goals."
+      },
+      {
+        "unit": 2,
+        "title": "Team sports",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Develop passing and receiving",
+          "Apply rules"
+        ],
+        "description": "Focus: develop passing and receiving, apply rules."
+      },
+      {
+        "unit": 3,
+        "title": "Health",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Understand puberty",
+          "Practice hygiene"
+        ],
+        "description": "Focus: understand puberty, practice hygiene."
+      },
+      {
+        "unit": 4,
+        "title": "Wellness",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Manage stress",
+          "Identify healthy relationships"
+        ],
+        "description": "Focus: manage stress, identify healthy relationships."
+      }
+    ]
+  },
+  {
+    "grade": "7",
+    "subject": "Mathematics",
+    "subjectId": "mathematics",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Rational numbers",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Add and subtract signed numbers",
+          "Multiply and divide rational numbers"
+        ],
+        "description": "Focus: add and subtract signed numbers, multiply and divide rational numbers."
+      },
+      {
+        "unit": 2,
+        "title": "Proportions",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Compute unit rates",
+          "Solve percent problems"
+        ],
+        "description": "Focus: compute unit rates, solve percent problems."
+      },
+      {
+        "unit": 3,
+        "title": "Expressions and geometry",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Solve inequalities",
+          "Use scale drawings"
+        ],
+        "description": "Focus: solve inequalities, use scale drawings."
+      },
+      {
+        "unit": 4,
+        "title": "Probability and statistics",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Compare samples",
+          "Calculate compound probabilities"
+        ],
+        "description": "Focus: compare samples, calculate compound probabilities."
+      }
+    ]
+  },
+  {
+    "grade": "7",
+    "subject": "English Language Arts",
+    "subjectId": "english-language-arts",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Literary analysis",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Analyze character development",
+          "Interpret themes"
+        ],
+        "description": "Focus: analyze character development, interpret themes."
+      },
+      {
+        "unit": 2,
+        "title": "Nonfiction",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Evaluate arguments",
+          "Analyze author perspective"
+        ],
+        "description": "Focus: evaluate arguments, analyze author perspective."
+      },
+      {
+        "unit": 3,
+        "title": "Research",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Assess source credibility",
+          "Write explanatory essays"
+        ],
+        "description": "Focus: assess source credibility, write explanatory essays."
+      },
+      {
+        "unit": 4,
+        "title": "Writing and speaking",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Develop arguments",
+          "Deliver presentations"
+        ],
+        "description": "Focus: develop arguments, deliver presentations."
+      }
+    ]
+  },
+  {
+    "grade": "7",
+    "subject": "Science",
+    "subjectId": "science",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Cells",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Compare cell structures",
+          "Explain cellular functions"
+        ],
+        "description": "Focus: compare cell structures, explain cellular functions."
+      },
+      {
+        "unit": 2,
+        "title": "Genetics",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Model inheritance",
+          "Explain variation"
+        ],
+        "description": "Focus: model inheritance, explain variation."
+      },
+      {
+        "unit": 3,
+        "title": "Evolution",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Analyze natural selection",
+          "Interpret fossil evidence"
+        ],
+        "description": "Focus: analyze natural selection, interpret fossil evidence."
+      },
+      {
+        "unit": 4,
+        "title": "Ecology",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Model food webs",
+          "Analyze population changes"
+        ],
+        "description": "Focus: model food webs, analyze population changes."
+      }
+    ]
+  },
+  {
+    "grade": "7",
+    "subject": "Social Studies",
+    "subjectId": "social-studies",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Medieval societies",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Compare feudal systems",
+          "Study Islamic civilizations"
+        ],
+        "description": "Focus: compare feudal systems, study Islamic civilizations."
+      },
+      {
+        "unit": 2,
+        "title": "Global empires",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Study African and Asian states",
+          "Trace trade"
+        ],
+        "description": "Focus: study African and Asian states, trace trade."
+      },
+      {
+        "unit": 3,
+        "title": "Renaissance and reform",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Analyze cultural change",
+          "Examine religious reform"
+        ],
+        "description": "Focus: analyze cultural change, examine religious reform."
+      },
+      {
+        "unit": 4,
+        "title": "Exploration",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Analyze colonization",
+          "Study global exchange"
+        ],
+        "description": "Focus: analyze colonization, study global exchange."
+      }
+    ]
+  },
+  {
+    "grade": "7",
+    "subject": "Art and Music",
+    "subjectId": "art-and-music",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Visual expression",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Use perspective",
+          "Explore color theory"
+        ],
+        "description": "Focus: use perspective, explore color theory."
+      },
+      {
+        "unit": 2,
+        "title": "Music",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Analyze musical structure",
+          "Practice performance"
+        ],
+        "description": "Focus: analyze musical structure, practice performance."
+      },
+      {
+        "unit": 3,
+        "title": "Design",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Create multimedia work",
+          "Compare cultural traditions"
+        ],
+        "description": "Focus: create multimedia work, compare cultural traditions."
+      },
+      {
+        "unit": 4,
+        "title": "Portfolio",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Develop a theme",
+          "Critique and revise"
+        ],
+        "description": "Focus: develop a theme, critique and revise."
+      }
+    ]
+  },
+  {
+    "grade": "7",
+    "subject": "Physical Education and Health",
+    "subjectId": "physical-education-and-health",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Fitness",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Monitor exercise intensity",
+          "Develop training habits"
+        ],
+        "description": "Focus: monitor exercise intensity, develop training habits."
+      },
+      {
+        "unit": 2,
+        "title": "Sports",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Apply game tactics",
+          "Practice cooperation"
+        ],
+        "description": "Focus: apply game tactics, practice cooperation."
+      },
+      {
+        "unit": 3,
+        "title": "Health",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Analyze nutrition",
+          "Discuss substance prevention"
+        ],
+        "description": "Focus: analyze nutrition, discuss substance prevention."
+      },
+      {
+        "unit": 4,
+        "title": "Wellness",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Practice decision making",
+          "Develop coping skills"
+        ],
+        "description": "Focus: practice decision making, develop coping skills."
+      }
+    ]
+  },
+  {
+    "grade": "8",
+    "subject": "Mathematics",
+    "subjectId": "mathematics",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Number systems",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Classify irrational numbers",
+          "Use scientific notation"
+        ],
+        "description": "Focus: classify irrational numbers, use scientific notation."
+      },
+      {
+        "unit": 2,
+        "title": "Linear relationships",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Solve linear equations",
+          "Calculate slope"
+        ],
+        "description": "Focus: solve linear equations, calculate slope."
+      },
+      {
+        "unit": 3,
+        "title": "Functions",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Compare functions",
+          "Solve systems of equations"
+        ],
+        "description": "Focus: compare functions, solve systems of equations."
+      },
+      {
+        "unit": 4,
+        "title": "Geometry and data",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Apply Pythagorean theorem",
+          "Analyze scatter plots"
+        ],
+        "description": "Focus: apply Pythagorean theorem, analyze scatter plots."
+      }
+    ]
+  },
+  {
+    "grade": "8",
+    "subject": "English Language Arts",
+    "subjectId": "english-language-arts",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Literature",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Analyze dialogue",
+          "Compare themes"
+        ],
+        "description": "Focus: analyze dialogue, compare themes."
+      },
+      {
+        "unit": 2,
+        "title": "Argument",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Evaluate reasoning",
+          "Identify conflicting evidence"
+        ],
+        "description": "Focus: evaluate reasoning, identify conflicting evidence."
+      },
+      {
+        "unit": 3,
+        "title": "Research",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Synthesize sources",
+          "Write analytical essays"
+        ],
+        "description": "Focus: synthesize sources, write analytical essays."
+      },
+      {
+        "unit": 4,
+        "title": "Communication",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Analyze media",
+          "Present and revise arguments"
+        ],
+        "description": "Focus: analyze media, present and revise arguments."
+      }
+    ]
+  },
+  {
+    "grade": "8",
+    "subject": "Science",
+    "subjectId": "science",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Matter",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Model atoms",
+          "Analyze chemical reactions"
+        ],
+        "description": "Focus: model atoms, analyze chemical reactions."
+      },
+      {
+        "unit": 2,
+        "title": "Motion and forces",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Apply Newtonian concepts",
+          "Interpret motion graphs"
+        ],
+        "description": "Focus: apply Newtonian concepts, interpret motion graphs."
+      },
+      {
+        "unit": 3,
+        "title": "Energy and waves",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Explain energy transfer",
+          "Model waves"
+        ],
+        "description": "Focus: explain energy transfer, model waves."
+      },
+      {
+        "unit": 4,
+        "title": "Engineering",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Investigate electricity",
+          "Optimize designs"
+        ],
+        "description": "Focus: investigate electricity, optimize designs."
+      }
+    ]
+  },
+  {
+    "grade": "8",
+    "subject": "Social Studies",
+    "subjectId": "social-studies",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Colonial America",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Examine colonial economies",
+          "Study slavery"
+        ],
+        "description": "Focus: examine colonial economies, study slavery."
+      },
+      {
+        "unit": 2,
+        "title": "Revolution and Constitution",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Analyze revolutionary causes",
+          "Examine federalism"
+        ],
+        "description": "Focus: analyze revolutionary causes, examine federalism."
+      },
+      {
+        "unit": 3,
+        "title": "Expansion and reform",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Study westward expansion",
+          "Analyze reform movements"
+        ],
+        "description": "Focus: study westward expansion, analyze reform movements."
+      },
+      {
+        "unit": 4,
+        "title": "Civil War and Reconstruction",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Examine causes and consequences",
+          "Analyze constitutional amendments"
+        ],
+        "description": "Focus: examine causes and consequences, analyze constitutional amendments."
+      }
+    ]
+  },
+  {
+    "grade": "8",
+    "subject": "Art and Music",
+    "subjectId": "art-and-music",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Art and identity",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Analyze visual messages",
+          "Develop compositions"
+        ],
+        "description": "Focus: analyze visual messages, develop compositions."
+      },
+      {
+        "unit": 2,
+        "title": "Music",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Interpret notation",
+          "Practice ensemble performance"
+        ],
+        "description": "Focus: interpret notation, practice ensemble performance."
+      },
+      {
+        "unit": 3,
+        "title": "Media arts",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Explore photography",
+          "Create digital projects"
+        ],
+        "description": "Focus: explore photography, create digital projects."
+      },
+      {
+        "unit": 4,
+        "title": "Portfolio",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Curate work",
+          "Explain artistic choices"
+        ],
+        "description": "Focus: curate work, explain artistic choices."
+      }
+    ]
+  },
+  {
+    "grade": "8",
+    "subject": "Physical Education and Health",
+    "subjectId": "physical-education-and-health",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "typical",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Fitness",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Plan workouts",
+          "Assess fitness progress"
+        ],
+        "description": "Focus: plan workouts, assess fitness progress."
+      },
+      {
+        "unit": 2,
+        "title": "Sports",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Apply advanced tactics",
+          "Practice sportsmanship"
+        ],
+        "description": "Focus: apply advanced tactics, practice sportsmanship."
+      },
+      {
+        "unit": 3,
+        "title": "Health",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Analyze health information",
+          "Discuss personal safety"
+        ],
+        "description": "Focus: analyze health information, discuss personal safety."
+      },
+      {
+        "unit": 4,
+        "title": "Wellness",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Set wellness goals",
+          "Practice communication"
+        ],
+        "description": "Focus: set wellness goals, practice communication."
+      }
+    ]
+  },
+  {
+    "grade": "9",
+    "subject": "Algebra I",
+    "subjectId": "algebra-i",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Expressions and equations",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Solve linear equations",
+          "Solve inequalities"
+        ],
+        "description": "Focus: solve linear equations, solve inequalities."
+      },
+      {
+        "unit": 2,
+        "title": "Linear functions",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Graph lines",
+          "Solve systems"
+        ],
+        "description": "Focus: graph lines, solve systems."
+      },
+      {
+        "unit": 3,
+        "title": "Exponents and polynomials",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Apply exponent rules",
+          "Factor polynomials"
+        ],
+        "description": "Focus: apply exponent rules, factor polynomials."
+      },
+      {
+        "unit": 4,
+        "title": "Quadratic functions",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Graph parabolas",
+          "Solve quadratic equations"
+        ],
+        "description": "Focus: graph parabolas, solve quadratic equations."
+      }
+    ]
+  },
+  {
+    "grade": "9",
+    "subject": "English Language Arts",
+    "subjectId": "english-language-arts",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Literary foundations",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Analyze characterization",
+          "Support interpretations"
+        ],
+        "description": "Focus: analyze characterization, support interpretations."
+      },
+      {
+        "unit": 2,
+        "title": "Nonfiction",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Analyze rhetoric",
+          "Evaluate evidence"
+        ],
+        "description": "Focus: analyze rhetoric, evaluate evidence."
+      },
+      {
+        "unit": 3,
+        "title": "Research",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Develop thesis statements",
+          "Integrate citations"
+        ],
+        "description": "Focus: develop thesis statements, integrate citations."
+      },
+      {
+        "unit": 4,
+        "title": "Composition",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Write literary analysis",
+          "Revise arguments"
+        ],
+        "description": "Focus: write literary analysis, revise arguments."
+      }
+    ]
+  },
+  {
+    "grade": "9",
+    "subject": "Biology",
+    "subjectId": "biology",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Biochemistry and cells",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Identify biomolecules",
+          "Explain membrane transport"
+        ],
+        "description": "Focus: identify biomolecules, explain membrane transport."
+      },
+      {
+        "unit": 2,
+        "title": "Cell processes",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Model photosynthesis",
+          "Explain respiration and mitosis"
+        ],
+        "description": "Focus: model photosynthesis, explain respiration and mitosis."
+      },
+      {
+        "unit": 3,
+        "title": "Genetics and evolution",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Predict inheritance",
+          "Explain natural selection"
+        ],
+        "description": "Focus: predict inheritance, explain natural selection."
+      },
+      {
+        "unit": 4,
+        "title": "Ecology",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Analyze energy flow",
+          "Model population dynamics"
+        ],
+        "description": "Focus: analyze energy flow, model population dynamics."
+      }
+    ]
+  },
+  {
+    "grade": "9",
+    "subject": "World History",
+    "subjectId": "world-history",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Early civilizations",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Compare ancient societies",
+          "Study belief systems"
+        ],
+        "description": "Focus: compare ancient societies, study belief systems."
+      },
+      {
+        "unit": 2,
+        "title": "Regional empires",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Analyze state formation",
+          "Trace trade networks"
+        ],
+        "description": "Focus: analyze state formation, trace trade networks."
+      },
+      {
+        "unit": 3,
+        "title": "Global exchange",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Study Renaissance and colonization",
+          "Analyze imperial systems"
+        ],
+        "description": "Focus: study Renaissance and colonization, analyze imperial systems."
+      },
+      {
+        "unit": 4,
+        "title": "Modern world",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Examine revolutions",
+          "Study industrialization"
+        ],
+        "description": "Focus: examine revolutions, study industrialization."
+      }
+    ]
+  },
+  {
+    "grade": "9",
+    "subject": "Physical Education and Health",
+    "subjectId": "physical-education-and-health",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Personal fitness",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Assess fitness levels",
+          "Set training goals"
+        ],
+        "description": "Focus: assess fitness levels, set training goals."
+      },
+      {
+        "unit": 2,
+        "title": "Movement and sport",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Apply game tactics",
+          "Practice safe exercise"
+        ],
+        "description": "Focus: apply game tactics, practice safe exercise."
+      },
+      {
+        "unit": 3,
+        "title": "Health education",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Evaluate health information",
+          "Practice risk reduction"
+        ],
+        "description": "Focus: evaluate health information, practice risk reduction."
+      },
+      {
+        "unit": 4,
+        "title": "Lifetime wellness",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Plan sustainable exercise",
+          "Develop stress management strategies"
+        ],
+        "description": "Focus: plan sustainable exercise, develop stress management strategies."
+      }
+    ]
+  },
+  {
+    "grade": "9",
+    "subject": "World Languages (elective)",
+    "subjectId": "world-languages-elective",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": true,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Communication",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Practice greetings",
+          "Build everyday vocabulary"
+        ],
+        "description": "Focus: practice greetings, build everyday vocabulary."
+      },
+      {
+        "unit": 2,
+        "title": "Grammar and culture",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Use common sentence structures",
+          "Explore cultural practices"
+        ],
+        "description": "Focus: use common sentence structures, explore cultural practices."
+      },
+      {
+        "unit": 3,
+        "title": "Conversation",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Ask and answer questions",
+          "Interpret short texts"
+        ],
+        "description": "Focus: ask and answer questions, interpret short texts."
+      },
+      {
+        "unit": 4,
+        "title": "Presentation",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Communicate on familiar topics",
+          "Complete a cultural project"
+        ],
+        "description": "Focus: communicate on familiar topics, complete a cultural project."
+      }
+    ]
+  },
+  {
+    "grade": "9",
+    "subject": "Visual and Performing Arts (elective)",
+    "subjectId": "visual-and-performing-arts-elective",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": true,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Foundations",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Explore artistic techniques",
+          "Study creative works"
+        ],
+        "description": "Focus: explore artistic techniques, study creative works."
+      },
+      {
+        "unit": 2,
+        "title": "Skill development",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Practice selected media or performance",
+          "Apply design principles"
+        ],
+        "description": "Focus: practice selected media or performance, apply design principles."
+      },
+      {
+        "unit": 3,
+        "title": "Creative project",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Develop an original work",
+          "Revise using feedback"
+        ],
+        "description": "Focus: develop an original work, revise using feedback."
+      },
+      {
+        "unit": 4,
+        "title": "Portfolio and performance",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Present finished work",
+          "Reflect on artistic choices"
+        ],
+        "description": "Focus: present finished work, reflect on artistic choices."
+      }
+    ]
+  },
+  {
+    "grade": "9",
+    "subject": "Computer Science (elective)",
+    "subjectId": "computer-science-elective",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": true,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Computing basics",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Explain algorithms",
+          "Practice digital citizenship"
+        ],
+        "description": "Focus: explain algorithms, practice digital citizenship."
+      },
+      {
+        "unit": 2,
+        "title": "Programming",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Use variables and conditionals",
+          "Develop simple programs"
+        ],
+        "description": "Focus: use variables and conditionals, develop simple programs."
+      },
+      {
+        "unit": 3,
+        "title": "Data and systems",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Organize data",
+          "Explain networks"
+        ],
+        "description": "Focus: organize data, explain networks."
+      },
+      {
+        "unit": 4,
+        "title": "Projects",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Test and debug programs",
+          "Present a computing project"
+        ],
+        "description": "Focus: test and debug programs, present a computing project."
+      }
+    ]
+  },
+  {
+    "grade": "10",
+    "subject": "Geometry",
+    "subjectId": "geometry",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Foundations",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Use definitions and postulates",
+          "Prove angle relationships"
+        ],
+        "description": "Focus: use definitions and postulates, prove angle relationships."
+      },
+      {
+        "unit": 2,
+        "title": "Congruence and similarity",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Prove triangle congruence",
+          "Solve similarity problems"
+        ],
+        "description": "Focus: prove triangle congruence, solve similarity problems."
+      },
+      {
+        "unit": 3,
+        "title": "Right triangles and circles",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Use trigonometric ratios",
+          "Analyze circle properties"
+        ],
+        "description": "Focus: use trigonometric ratios, analyze circle properties."
+      },
+      {
+        "unit": 4,
+        "title": "Measurement and coordinates",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Calculate volume",
+          "Write coordinate proofs"
+        ],
+        "description": "Focus: calculate volume, write coordinate proofs."
+      }
+    ]
+  },
+  {
+    "grade": "10",
+    "subject": "English Language Arts",
+    "subjectId": "english-language-arts",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "World literature",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Analyze cultural context",
+          "Compare themes"
+        ],
+        "description": "Focus: analyze cultural context, compare themes."
+      },
+      {
+        "unit": 2,
+        "title": "Rhetoric",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Evaluate persuasion",
+          "Analyze argument structure"
+        ],
+        "description": "Focus: evaluate persuasion, analyze argument structure."
+      },
+      {
+        "unit": 3,
+        "title": "Research",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Synthesize credible sources",
+          "Develop analytical writing"
+        ],
+        "description": "Focus: synthesize credible sources, develop analytical writing."
+      },
+      {
+        "unit": 4,
+        "title": "Composition",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Write comparative essays",
+          "Present arguments"
+        ],
+        "description": "Focus: write comparative essays, present arguments."
+      }
+    ]
+  },
+  {
+    "grade": "10",
+    "subject": "Chemistry",
+    "subjectId": "chemistry",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Matter and atoms",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Describe atomic structure",
+          "Use periodic trends"
+        ],
+        "description": "Focus: describe atomic structure, use periodic trends."
+      },
+      {
+        "unit": 2,
+        "title": "Bonding and reactions",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Explain bonding",
+          "Balance equations"
+        ],
+        "description": "Focus: explain bonding, balance equations."
+      },
+      {
+        "unit": 3,
+        "title": "Stoichiometry",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Calculate mole ratios",
+          "Analyze reaction yields"
+        ],
+        "description": "Focus: calculate mole ratios, analyze reaction yields."
+      },
+      {
+        "unit": 4,
+        "title": "Solutions and energy",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Explain acids and bases",
+          "Analyze thermochemistry"
+        ],
+        "description": "Focus: explain acids and bases, analyze thermochemistry."
+      }
+    ]
+  },
+  {
+    "grade": "10",
+    "subject": "World History",
+    "subjectId": "world-history",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Enlightenment and revolutions",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Analyze political ideas",
+          "Compare revolutions"
+        ],
+        "description": "Focus: analyze political ideas, compare revolutions."
+      },
+      {
+        "unit": 2,
+        "title": "Industrialization and imperialism",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Explain economic change",
+          "Analyze colonialism"
+        ],
+        "description": "Focus: explain economic change, analyze colonialism."
+      },
+      {
+        "unit": 3,
+        "title": "Global conflict",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Study world wars",
+          "Examine genocide and diplomacy"
+        ],
+        "description": "Focus: study world wars, examine genocide and diplomacy."
+      },
+      {
+        "unit": 4,
+        "title": "Contemporary world",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Analyze Cold War",
+          "Study decolonization and globalization"
+        ],
+        "description": "Focus: analyze Cold War, study decolonization and globalization."
+      }
+    ]
+  },
+  {
+    "grade": "10",
+    "subject": "Physical Education and Health",
+    "subjectId": "physical-education-and-health",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Personal fitness",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Assess fitness levels",
+          "Set training goals"
+        ],
+        "description": "Focus: assess fitness levels, set training goals."
+      },
+      {
+        "unit": 2,
+        "title": "Movement and sport",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Apply game tactics",
+          "Practice safe exercise"
+        ],
+        "description": "Focus: apply game tactics, practice safe exercise."
+      },
+      {
+        "unit": 3,
+        "title": "Health education",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Evaluate health information",
+          "Practice risk reduction"
+        ],
+        "description": "Focus: evaluate health information, practice risk reduction."
+      },
+      {
+        "unit": 4,
+        "title": "Lifetime wellness",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Plan sustainable exercise",
+          "Develop stress management strategies"
+        ],
+        "description": "Focus: plan sustainable exercise, develop stress management strategies."
+      }
+    ]
+  },
+  {
+    "grade": "10",
+    "subject": "World Languages (elective)",
+    "subjectId": "world-languages-elective",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": true,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Communication",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Practice greetings",
+          "Build everyday vocabulary"
+        ],
+        "description": "Focus: practice greetings, build everyday vocabulary."
+      },
+      {
+        "unit": 2,
+        "title": "Grammar and culture",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Use common sentence structures",
+          "Explore cultural practices"
+        ],
+        "description": "Focus: use common sentence structures, explore cultural practices."
+      },
+      {
+        "unit": 3,
+        "title": "Conversation",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Ask and answer questions",
+          "Interpret short texts"
+        ],
+        "description": "Focus: ask and answer questions, interpret short texts."
+      },
+      {
+        "unit": 4,
+        "title": "Presentation",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Communicate on familiar topics",
+          "Complete a cultural project"
+        ],
+        "description": "Focus: communicate on familiar topics, complete a cultural project."
+      }
+    ]
+  },
+  {
+    "grade": "10",
+    "subject": "Visual and Performing Arts (elective)",
+    "subjectId": "visual-and-performing-arts-elective",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": true,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Foundations",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Explore artistic techniques",
+          "Study creative works"
+        ],
+        "description": "Focus: explore artistic techniques, study creative works."
+      },
+      {
+        "unit": 2,
+        "title": "Skill development",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Practice selected media or performance",
+          "Apply design principles"
+        ],
+        "description": "Focus: practice selected media or performance, apply design principles."
+      },
+      {
+        "unit": 3,
+        "title": "Creative project",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Develop an original work",
+          "Revise using feedback"
+        ],
+        "description": "Focus: develop an original work, revise using feedback."
+      },
+      {
+        "unit": 4,
+        "title": "Portfolio and performance",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Present finished work",
+          "Reflect on artistic choices"
+        ],
+        "description": "Focus: present finished work, reflect on artistic choices."
+      }
+    ]
+  },
+  {
+    "grade": "10",
+    "subject": "Computer Science (elective)",
+    "subjectId": "computer-science-elective",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": true,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Computing basics",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Explain algorithms",
+          "Practice digital citizenship"
+        ],
+        "description": "Focus: explain algorithms, practice digital citizenship."
+      },
+      {
+        "unit": 2,
+        "title": "Programming",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Use variables and conditionals",
+          "Develop simple programs"
+        ],
+        "description": "Focus: use variables and conditionals, develop simple programs."
+      },
+      {
+        "unit": 3,
+        "title": "Data and systems",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Organize data",
+          "Explain networks"
+        ],
+        "description": "Focus: organize data, explain networks."
+      },
+      {
+        "unit": 4,
+        "title": "Projects",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Test and debug programs",
+          "Present a computing project"
+        ],
+        "description": "Focus: test and debug programs, present a computing project."
+      }
+    ]
+  },
+  {
+    "grade": "11",
+    "subject": "Algebra II",
+    "subjectId": "algebra-ii",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Functions and systems",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Transform functions",
+          "Solve nonlinear systems"
+        ],
+        "description": "Focus: transform functions, solve nonlinear systems."
+      },
+      {
+        "unit": 2,
+        "title": "Polynomials and rational functions",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Analyze roots",
+          "Simplify rational expressions"
+        ],
+        "description": "Focus: analyze roots, simplify rational expressions."
+      },
+      {
+        "unit": 3,
+        "title": "Exponential and logarithmic functions",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Solve exponential equations",
+          "Apply logarithms"
+        ],
+        "description": "Focus: solve exponential equations, apply logarithms."
+      },
+      {
+        "unit": 4,
+        "title": "Sequences and statistics",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Analyze sequences",
+          "Interpret probability and data"
+        ],
+        "description": "Focus: analyze sequences, interpret probability and data."
+      }
+    ]
+  },
+  {
+    "grade": "11",
+    "subject": "English Language Arts",
+    "subjectId": "english-language-arts",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "American literature",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Analyze historical context",
+          "Examine literary movements"
+        ],
+        "description": "Focus: analyze historical context, examine literary movements."
+      },
+      {
+        "unit": 2,
+        "title": "Rhetoric",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Analyze speeches",
+          "Evaluate persuasive techniques"
+        ],
+        "description": "Focus: analyze speeches, evaluate persuasive techniques."
+      },
+      {
+        "unit": 3,
+        "title": "Research",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Develop sustained arguments",
+          "Integrate scholarly sources"
+        ],
+        "description": "Focus: develop sustained arguments, integrate scholarly sources."
+      },
+      {
+        "unit": 4,
+        "title": "Composition",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Write synthesis essays",
+          "Revise for style"
+        ],
+        "description": "Focus: write synthesis essays, revise for style."
+      }
+    ]
+  },
+  {
+    "grade": "11",
+    "subject": "Physics",
+    "subjectId": "physics",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Motion",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Interpret kinematics graphs",
+          "Calculate acceleration"
+        ],
+        "description": "Focus: interpret kinematics graphs, calculate acceleration."
+      },
+      {
+        "unit": 2,
+        "title": "Forces and momentum",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Apply Newton laws",
+          "Analyze collisions"
+        ],
+        "description": "Focus: apply Newton laws, analyze collisions."
+      },
+      {
+        "unit": 3,
+        "title": "Energy and waves",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Apply conservation of energy",
+          "Model wave behavior"
+        ],
+        "description": "Focus: apply conservation of energy, model wave behavior."
+      },
+      {
+        "unit": 4,
+        "title": "Electricity and magnetism",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Analyze circuits",
+          "Explain electromagnetic interactions"
+        ],
+        "description": "Focus: analyze circuits, explain electromagnetic interactions."
+      }
+    ]
+  },
+  {
+    "grade": "11",
+    "subject": "U.S. History",
+    "subjectId": "u-s-history",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Reconstruction and industrialization",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Analyze Reconstruction",
+          "Study immigration and industry"
+        ],
+        "description": "Focus: analyze Reconstruction, study immigration and industry."
+      },
+      {
+        "unit": 2,
+        "title": "Progressive era and world wars",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Examine reforms",
+          "Analyze U.S. foreign policy"
+        ],
+        "description": "Focus: examine reforms, analyze U.S. foreign policy."
+      },
+      {
+        "unit": 3,
+        "title": "Cold War and civil rights",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Study containment",
+          "Analyze civil rights movements"
+        ],
+        "description": "Focus: study containment, analyze civil rights movements."
+      },
+      {
+        "unit": 4,
+        "title": "Modern America",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Examine political change",
+          "Analyze contemporary historical debates"
+        ],
+        "description": "Focus: examine political change, analyze contemporary historical debates."
+      }
+    ]
+  },
+  {
+    "grade": "11",
+    "subject": "Physical Education and Health",
+    "subjectId": "physical-education-and-health",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Personal fitness",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Assess fitness levels",
+          "Set training goals"
+        ],
+        "description": "Focus: assess fitness levels, set training goals."
+      },
+      {
+        "unit": 2,
+        "title": "Movement and sport",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Apply game tactics",
+          "Practice safe exercise"
+        ],
+        "description": "Focus: apply game tactics, practice safe exercise."
+      },
+      {
+        "unit": 3,
+        "title": "Health education",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Evaluate health information",
+          "Practice risk reduction"
+        ],
+        "description": "Focus: evaluate health information, practice risk reduction."
+      },
+      {
+        "unit": 4,
+        "title": "Lifetime wellness",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Plan sustainable exercise",
+          "Develop stress management strategies"
+        ],
+        "description": "Focus: plan sustainable exercise, develop stress management strategies."
+      }
+    ]
+  },
+  {
+    "grade": "11",
+    "subject": "World Languages (elective)",
+    "subjectId": "world-languages-elective",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": true,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Communication",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Practice greetings",
+          "Build everyday vocabulary"
+        ],
+        "description": "Focus: practice greetings, build everyday vocabulary."
+      },
+      {
+        "unit": 2,
+        "title": "Grammar and culture",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Use common sentence structures",
+          "Explore cultural practices"
+        ],
+        "description": "Focus: use common sentence structures, explore cultural practices."
+      },
+      {
+        "unit": 3,
+        "title": "Conversation",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Ask and answer questions",
+          "Interpret short texts"
+        ],
+        "description": "Focus: ask and answer questions, interpret short texts."
+      },
+      {
+        "unit": 4,
+        "title": "Presentation",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Communicate on familiar topics",
+          "Complete a cultural project"
+        ],
+        "description": "Focus: communicate on familiar topics, complete a cultural project."
+      }
+    ]
+  },
+  {
+    "grade": "11",
+    "subject": "Visual and Performing Arts (elective)",
+    "subjectId": "visual-and-performing-arts-elective",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": true,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Foundations",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Explore artistic techniques",
+          "Study creative works"
+        ],
+        "description": "Focus: explore artistic techniques, study creative works."
+      },
+      {
+        "unit": 2,
+        "title": "Skill development",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Practice selected media or performance",
+          "Apply design principles"
+        ],
+        "description": "Focus: practice selected media or performance, apply design principles."
+      },
+      {
+        "unit": 3,
+        "title": "Creative project",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Develop an original work",
+          "Revise using feedback"
+        ],
+        "description": "Focus: develop an original work, revise using feedback."
+      },
+      {
+        "unit": 4,
+        "title": "Portfolio and performance",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Present finished work",
+          "Reflect on artistic choices"
+        ],
+        "description": "Focus: present finished work, reflect on artistic choices."
+      }
+    ]
+  },
+  {
+    "grade": "11",
+    "subject": "Computer Science (elective)",
+    "subjectId": "computer-science-elective",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": true,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Computing basics",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Explain algorithms",
+          "Practice digital citizenship"
+        ],
+        "description": "Focus: explain algorithms, practice digital citizenship."
+      },
+      {
+        "unit": 2,
+        "title": "Programming",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Use variables and conditionals",
+          "Develop simple programs"
+        ],
+        "description": "Focus: use variables and conditionals, develop simple programs."
+      },
+      {
+        "unit": 3,
+        "title": "Data and systems",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Organize data",
+          "Explain networks"
+        ],
+        "description": "Focus: organize data, explain networks."
+      },
+      {
+        "unit": 4,
+        "title": "Projects",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Test and debug programs",
+          "Present a computing project"
+        ],
+        "description": "Focus: test and debug programs, present a computing project."
+      }
+    ]
+  },
+  {
+    "grade": "12",
+    "subject": "Precalculus",
+    "subjectId": "precalculus",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Functions",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Analyze polynomial and rational functions",
+          "Compose and invert functions"
+        ],
+        "description": "Focus: analyze polynomial and rational functions, compose and invert functions."
+      },
+      {
+        "unit": 2,
+        "title": "Trigonometry",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Use unit circle",
+          "Solve trigonometric equations"
+        ],
+        "description": "Focus: use unit circle, solve trigonometric equations."
+      },
+      {
+        "unit": 3,
+        "title": "Advanced functions",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Model exponential and logarithmic behavior",
+          "Analyze conic sections"
+        ],
+        "description": "Focus: model exponential and logarithmic behavior, analyze conic sections."
+      },
+      {
+        "unit": 4,
+        "title": "Calculus preparation",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Explore limits",
+          "Analyze rates of change"
+        ],
+        "description": "Focus: explore limits, analyze rates of change."
+      }
+    ]
+  },
+  {
+    "grade": "12",
+    "subject": "English Language Arts",
+    "subjectId": "english-language-arts",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Literary interpretation",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Analyze complex texts",
+          "Compare critical perspectives"
+        ],
+        "description": "Focus: analyze complex texts, compare critical perspectives."
+      },
+      {
+        "unit": 2,
+        "title": "Argument",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Evaluate nuanced claims",
+          "Write rhetorical analysis"
+        ],
+        "description": "Focus: evaluate nuanced claims, write rhetorical analysis."
+      },
+      {
+        "unit": 3,
+        "title": "Independent research",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Form research questions",
+          "Synthesize evidence"
+        ],
+        "description": "Focus: form research questions, synthesize evidence."
+      },
+      {
+        "unit": 4,
+        "title": "College and career writing",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Revise extended essays",
+          "Prepare formal presentations"
+        ],
+        "description": "Focus: revise extended essays, prepare formal presentations."
+      }
+    ]
+  },
+  {
+    "grade": "12",
+    "subject": "Environmental Science",
+    "subjectId": "environmental-science",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Earth resources",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Analyze ecosystems",
+          "Explain biogeochemical cycles"
+        ],
+        "description": "Focus: analyze ecosystems, explain biogeochemical cycles."
+      },
+      {
+        "unit": 2,
+        "title": "Population and biodiversity",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Model population growth",
+          "Evaluate biodiversity loss"
+        ],
+        "description": "Focus: model population growth, evaluate biodiversity loss."
+      },
+      {
+        "unit": 3,
+        "title": "Pollution and climate",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Analyze emissions",
+          "Evaluate water and air pollution"
+        ],
+        "description": "Focus: analyze emissions, evaluate water and air pollution."
+      },
+      {
+        "unit": 4,
+        "title": "Sustainability",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Compare energy sources",
+          "Evaluate conservation policies"
+        ],
+        "description": "Focus: compare energy sources, evaluate conservation policies."
+      }
+    ]
+  },
+  {
+    "grade": "12",
+    "subject": "Government and Economics",
+    "subjectId": "government-and-economics",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Constitution and institutions",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Analyze federalism",
+          "Compare branches"
+        ],
+        "description": "Focus: analyze federalism, compare branches."
+      },
+      {
+        "unit": 2,
+        "title": "Civil rights and participation",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Interpret constitutional rights",
+          "Analyze elections"
+        ],
+        "description": "Focus: interpret constitutional rights, analyze elections."
+      },
+      {
+        "unit": 3,
+        "title": "Microeconomics",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Model supply and demand",
+          "Explain opportunity cost"
+        ],
+        "description": "Focus: model supply and demand, explain opportunity cost."
+      },
+      {
+        "unit": 4,
+        "title": "Macroeconomics and finance",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Interpret inflation and unemployment",
+          "Compare budgets and credit"
+        ],
+        "description": "Focus: interpret inflation and unemployment, compare budgets and credit."
+      }
+    ]
+  },
+  {
+    "grade": "12",
+    "subject": "Physical Education and Health",
+    "subjectId": "physical-education-and-health",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": false,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Personal fitness",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Assess fitness levels",
+          "Set training goals"
+        ],
+        "description": "Focus: assess fitness levels, set training goals."
+      },
+      {
+        "unit": 2,
+        "title": "Movement and sport",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Apply game tactics",
+          "Practice safe exercise"
+        ],
+        "description": "Focus: apply game tactics, practice safe exercise."
+      },
+      {
+        "unit": 3,
+        "title": "Health education",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Evaluate health information",
+          "Practice risk reduction"
+        ],
+        "description": "Focus: evaluate health information, practice risk reduction."
+      },
+      {
+        "unit": 4,
+        "title": "Lifetime wellness",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Plan sustainable exercise",
+          "Develop stress management strategies"
+        ],
+        "description": "Focus: plan sustainable exercise, develop stress management strategies."
+      }
+    ]
+  },
+  {
+    "grade": "12",
+    "subject": "World Languages (elective)",
+    "subjectId": "world-languages-elective",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": true,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Communication",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Practice greetings",
+          "Build everyday vocabulary"
+        ],
+        "description": "Focus: practice greetings, build everyday vocabulary."
+      },
+      {
+        "unit": 2,
+        "title": "Grammar and culture",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Use common sentence structures",
+          "Explore cultural practices"
+        ],
+        "description": "Focus: use common sentence structures, explore cultural practices."
+      },
+      {
+        "unit": 3,
+        "title": "Conversation",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Ask and answer questions",
+          "Interpret short texts"
+        ],
+        "description": "Focus: ask and answer questions, interpret short texts."
+      },
+      {
+        "unit": 4,
+        "title": "Presentation",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Communicate on familiar topics",
+          "Complete a cultural project"
+        ],
+        "description": "Focus: communicate on familiar topics, complete a cultural project."
+      }
+    ]
+  },
+  {
+    "grade": "12",
+    "subject": "Visual and Performing Arts (elective)",
+    "subjectId": "visual-and-performing-arts-elective",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": true,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Foundations",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Explore artistic techniques",
+          "Study creative works"
+        ],
+        "description": "Focus: explore artistic techniques, study creative works."
+      },
+      {
+        "unit": 2,
+        "title": "Skill development",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Practice selected media or performance",
+          "Apply design principles"
+        ],
+        "description": "Focus: practice selected media or performance, apply design principles."
+      },
+      {
+        "unit": 3,
+        "title": "Creative project",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Develop an original work",
+          "Revise using feedback"
+        ],
+        "description": "Focus: develop an original work, revise using feedback."
+      },
+      {
+        "unit": 4,
+        "title": "Portfolio and performance",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Present finished work",
+          "Reflect on artistic choices"
+        ],
+        "description": "Focus: present finished work, reflect on artistic choices."
+      }
+    ]
+  },
+  {
+    "grade": "12",
+    "subject": "Computer Science (elective)",
+    "subjectId": "computer-science-elective",
+    "timelineType": "estimated",
+    "verified": false,
+    "coursePlacement": "illustrative",
+    "elective": true,
+    "units": [
+      {
+        "unit": 1,
+        "title": "Computing basics",
+        "period": "September–October",
+        "startMonth": 9,
+        "endMonth": 10,
+        "topics": [
+          "Explain algorithms",
+          "Practice digital citizenship"
+        ],
+        "description": "Focus: explain algorithms, practice digital citizenship."
+      },
+      {
+        "unit": 2,
+        "title": "Programming",
+        "period": "November–January",
+        "startMonth": 11,
+        "endMonth": 1,
+        "topics": [
+          "Use variables and conditionals",
+          "Develop simple programs"
+        ],
+        "description": "Focus: use variables and conditionals, develop simple programs."
+      },
+      {
+        "unit": 3,
+        "title": "Data and systems",
+        "period": "February–March",
+        "startMonth": 2,
+        "endMonth": 3,
+        "topics": [
+          "Organize data",
+          "Explain networks"
+        ],
+        "description": "Focus: organize data, explain networks."
+      },
+      {
+        "unit": 4,
+        "title": "Projects",
+        "period": "April–June",
+        "startMonth": 4,
+        "endMonth": 6,
+        "topics": [
+          "Test and debug programs",
+          "Present a computing project"
+        ],
+        "description": "Focus: test and debug programs, present a computing project."
+      }
+    ]
+  }
+]

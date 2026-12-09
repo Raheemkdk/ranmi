@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Ranmi</title>
+    <!-- <link rel="stylesheet" href="//netdna.bootstrapcdn.com/bootstrap/3.0.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="//netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.min.css"> -->
+    <!-- Added extra slash to tell the browser to go back to the style since the new routes adds extra stuff -->
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="container">
+    <div class="jumbotron text-center">
+            <!-- <img src="img/nameLogo.png" alt="Ranmi Logo"> -->
+            <div class="demName">
+               <a href="/"><img src="/img/nameLogo.png"  alt="Ranmi Logo"></a> 
+                <!-- <h2>RANMI</h2> -->
+            </div>
+        
+        <div class="signup">
+                <!-- <p>Login</p> -->
+                <a href="/logout" class="btn btn-default btn-sm gold">Logout</a>
+                <a href="/savedSchools" class="btn btn-default btn-sm gold">Saved Schools</a>
+                <!-- <p>Signup</p> -->
+                    <a href="/signup" class="btn btn-default gold"><span class="fa fa-user"></span>Resources</a>
+
+            </div>
+    </div>
+
+    <form id="gradeMatchForm">
+    <!-- Added required so they know they need to enter info before grade matching -->
+    <input type="text" id="country"
+        placeholder="Enter Country" required>
+
+    <input type="text" id="preGrade"
+        placeholder="Enter Grade" required>
+
+    <input type="number" id="age"
+        placeholder="Enter Age" required>
+
+    <button type="submit" class="btn btn-warning btn-lg">
+        Match Grade
+    </button>
+</form>
+
+<div id="gradeResult"></div>
+
+<script src="/gradeMatch.js"></script>
+</body>

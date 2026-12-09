@@ -24,7 +24,7 @@ function school(e) {
     console.log(data)
     console.log(data.schoolData)
     console.log(data.schIdData)
-    console.log(data.data.data[0].ncesId)
+    // console.log(data.data.data[0].ncesId)
     visInformation.innerText = data.data.data[0].ncesId
     schInformation.innerText = `Total School in District: ${data.schoolData.length}`
 

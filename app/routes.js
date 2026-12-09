@@ -2,7 +2,7 @@ const { ObjectId } = require('mongodb')
 
 // Load the Saved Schools Model
 const savedSchool = require('./models/savedSchools.js');
-module.exports = function (app, passport, db) {
+module.exports = function (app, passport, db, testGemini, curriculum) {
 
   // normal routes ===============================================================
 
@@ -37,6 +37,44 @@ module.exports = function (app, passport, db) {
     })
   });
 
+  // route for grade matching and using gemini
+  app.post('/gradeMatch', async (req, res) => {
+
+    const { country, preGrade, age } = req.body;
+
+    if (!country || !preGrade || !age) {
+      return res.status(400).json({
+        error: "All fields are required"
+      });
+    }
+
+
+    // Call my function from server where the logic resides
+    const result = await testGemini(
+      country, preGrade, age
+    );
+    // sending result over 
+    res.json(result);
+
+  });
+
+  //Route to get the curicullum guide
+  app.get('/curriculum/:grade', (req, res) => {
+
+    const { grade } = req.params;
+
+    console.log(grade);
+    console.log(typeof curriculum);
+    console.log(Array.isArray(curriculum))
+
+    const subjects = curriculum.filter(item => item.grade === grade);
+
+    res.json(subjects);
+  });
+  // render the gradeMatch page
+  app.get('/gradeMatch', (req, res) => {
+    res.render('gradeMatch.ejs');
+  });
   // Saved School SECTION =========================
   app.post('/saveSchool', isLoggedIn, async (req, res) => {
 
@@ -63,13 +101,13 @@ module.exports = function (app, passport, db) {
           schoolId: schoolId,
           schoolName: req.body.schoolName,
           schoolTotEnroll: req.body.schoolTotEnroll,
-    schoolRating: req.body.schoolRating,
-    address: {
-        street: req.body.street,
-        city: req.body.city,
-        state: req.body.state,
-        zip: req.body.zip
-    },
+          schoolRating: req.body.schoolRating,
+          address: {
+            street: req.body.street,
+            city: req.body.city,
+            state: req.body.state,
+            zip: req.body.zip
+          },
           userId: userId
         })
         res.status(200).json({ isSaved: true });
@@ -87,16 +125,31 @@ module.exports = function (app, passport, db) {
     const userId = req.user._id;
 
     const schools = await savedSchool.find({
-        userId: userId
+      userId: userId
     });
 
-    res.render('savedSchools.ejs', {
+    db.collection('savedschools').find().toArray((err, result) => {
+      console.log(result)
+      if (err) return console.log(err)
+      res.render('savedSchool.ejs', {
         user: req.user,
-        schools: schools
-    });
+        schools: result,
+      })
+    })
 
-});
+    // res.render('savedSchool.ejs', {
+    //     user: req.user,
+    //     schools: schools,
+    //     schoolId : schoolId,
+    //     schoolName : schoolName
+    // });
 
+  });
+
+  //loading information from saved School Database =========================
+  app.get('/savedSchools', isLoggedIn, (req, res) => {
+    db.collection('savedschools').find()
+  });
   // LOGOUT ==============================
   app.get('/logout', function (req, res) {
     req.logout(() => {

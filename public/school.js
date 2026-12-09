@@ -1,6 +1,8 @@
 const schoolInfo = document.querySelector('#schoolInfo')
 const schoolId = schoolInfo.dataset.id
 const saveButton = document.querySelector('#saveSchool');
+const gradeSubject = document.getElementById('grdSubject');
+const subjectUnits = document.getElementById('subjectUnits');
 console.log(schoolId)
 // request to back end
 // Would need to declare some variables outside of the fecth to get what I want
@@ -21,7 +23,7 @@ fetch(`/api/schools/${schoolId}`)
             console.log(school.enrollment.total);
             console.log(school.address);
 
-            fetch('api/districts', {
+            fetch('/saveSchool', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json'
@@ -43,11 +45,11 @@ fetch(`/api/schools/${schoolId}`)
                 .then(data => {
                     console.log(data);
                     // dont need to compare boolean to true
-                    if(data.isSaved){
-                        saveButton.innerText = 'Unsaved'
+                    if (data.isSaved) {
+                        saveButton.innerText = 'Unsave'
                     }
-                    else{
-                         saveButton.innerText = 'Saved'
+                    else {
+                        saveButton.innerText = 'Save'
                     }
                 })
                 .catch(error => console.error(error));
@@ -80,13 +82,74 @@ fetch(`/api/schools/${schoolId}`)
             grdBtn.innerText = year;
 
             grdBtn.addEventListener('click', () => {
-                console.log(year);
+                // used an itenary operator to replace get rid of the 0 infront of grae to match what I am getting from my other Api
+                const grade = year === "KG" ? "K" : year.replace(/^0/, "");
+                console.log(grade);
+
+                fetch(`/curriculum/${grade}`)
+                    .then(res => res.json())
+                    .then(data => {
+                        console.log(data);
+
+                        gradeSubject.innerHTML = '';
+
+                        data.forEach(item => {
+                            const btn = document.createElement('button');
+
+                            btn.innerText = item.subject;
+
+                            btn.addEventListener('click', () => {
+                                console.log(item.units);
+
+                                
+
+                                    subjectUnits.replaceChildren();
+
+                                    item.units.forEach(unit => {
+                                        const unitCard = document.createElement('div');
+                                        unitCard.classList.add('unitCard');
+
+                                        const title = document.createElement('h3');
+                                        title.innerText = unit.title;
+
+                                        const period = document.createElement('h4');
+                                        period.innerText = unit.period;
+
+                                        const description = document.createElement('p');
+                                        description.innerText = unit.description;
+
+                                        const topicList = document.createElement('ul');
+
+                                        unit.topics.forEach(topic => {
+                                            const li = document.createElement('li');
+                                            li.innerText = topic;
+
+                                            topicList.appendChild(li);
+                                        });
+
+                                        unitCard.appendChild(title);
+                                        unitCard.appendChild(period);
+                                        unitCard.appendChild(description);
+                                        unitCard.appendChild(topicList);
+
+                                        subjectUnits.appendChild(unitCard);
+                                    
+                                    })
+                            });
+
+                            gradeSubject.appendChild(btn);
+                        })
+
+
+                    })
+                    .catch(error => console.error(error));
+
+
             })
             grades.appendChild(grdBtn);
-
         })
 
+
+
     })
-
-
     .catch(error => console.error(error))
