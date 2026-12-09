@@ -81,6 +81,22 @@ module.exports = function (app, passport, db) {
     }
   });
 
+  // Opening the Saved School EJS =========================
+  app.get('/savedSchools', isLoggedIn, async (req, res) => {
+
+    const userId = req.user._id;
+
+    const schools = await savedSchool.find({
+        userId: userId
+    });
+
+    res.render('savedSchools.ejs', {
+        user: req.user,
+        schools: schools
+    });
+
+});
+
   // LOGOUT ==============================
   app.get('/logout', function (req, res) {
     req.logout(() => {
