@@ -24,133 +24,177 @@ function school(e) {
     console.log(data)
     console.log(data.schoolData)
     console.log(data.schIdData)
-    // console.log(data.data.data[0].ncesId)
-    visInformation.innerText = data.data.data[0].ncesId
-    schInformation.innerText = `Total School in District: ${data.schoolData.length}`
+    console.log(data.data.data.address);
+console.log(Array.isArray(data.data.data));
+    // console.log(data.data.data)
+    visInformation.innerHTML = '';
 
- let sectionSee = document.getElementById('pepSee')
-    data.schoolData.forEach(school=>{
-        let schoolCard = document.createElement('a');
-        // route to my other ejs for the specific school people click on
-        schoolCard.setAttribute("href", `/school/${school.ncesId}`)
-          let schoolnames = document.createElement('dt')
-          schoolnames.innerText = school.name
-          let schooladdy = document.createElement('dd')
-          schooladdy.innerText = `${school.address.street},${school.address.city},${school.address.state},${school.address.zip}`
-          // schInformation.innerText += school.name
-          // document.getElementById('pepSee').appendChild(schoolnames,schooladdy)
-        //   const googly = document.createDocumentFragment();
-        //   googly.appendChild(schoolnames);
-        //   googly.appendChild(schooladdy);
-        // schoolCard.appendChild(googly)
-          schoolCard.appendChild(schoolnames);
-          schoolCard.appendChild(schooladdy);
-        sectionSee.appendChild(schoolCard)
+data.data.data.forEach(district => {
+
+    const districtButton = document.createElement('button');
+
+    districtButton.classList.add('districtCard');
+    districtButton.type = 'button';
+
+    const schoolImg = document.createElement('img');
+    schoolImg.src = 'img/littleSchool.jpg';
+    schoolImg.alt = '';
+
+    const districtName = document.createElement('h3');
+    districtName.innerText = district.name;
+
+    const city = district.address?.city || district.county || '';
+    const state = district.address?.state || district.state || '';
+    const place = [city, state].filter(Boolean).join(', ');
+
+    const enrollment = district.enrollmentTotal != null
+        ? Number(district.enrollmentTotal).toLocaleString('en-US')
+        : (district.enrollment?.total != null
+            ? Number(district.enrollment.total).toLocaleString('en-US')
+            : null);
+
+    const schoolCount = district.schoolsCount ?? district.schoolCount ?? district.numberOfSchools;
+
+    const districtMeta = document.createElement('p');
+
+    function setDetails(count) {
+        districtMeta.innerText = [
+            place,
+            count != null ? `${count} Schools` : null,
+            enrollment != null ? `${enrollment} Students` : null
+        ].filter(Boolean).join('  •  ');
     }
-    )
+
+    setDetails(schoolCount);
+
+    console.log(district.address)
+
+    const textWrap = document.createElement('div');
+    textWrap.appendChild(districtName);
+    textWrap.appendChild(districtMeta);
+
+    districtButton.appendChild(schoolImg);
+    districtButton.appendChild(textWrap);
+
+    if (schoolCount == null && district.ncesId) {
+        fetch(`/districts/${district.ncesId}/schools`)
+            .then(res => res.json())
+            .then(schoolData => {
+                const schools = Array.isArray(schoolData?.data)
+                    ? schoolData.data
+                    : Array.isArray(schoolData)
+                        ? schoolData
+                        : [];
+                setDetails(schools.length);
+            })
+            .catch(error => console.error(error));
+    }
+
+    districtButton.addEventListener('click', () => {
+
+    const districtId = district.ncesId;
+
+    getDistrictInfo(districtId);
+
+});
+
+    visInformation.appendChild(districtButton);
+});
+
 
 
   })
 }
-// const thumbUp = document.getElementsByClassName("fa-thumbs-up");
-// const unpaid = document.getElementsByClassName("unpaidBtn");
-// const thumbDown = document.getElementsByClassName("fa-thumbs-down");
-// const trash = document.getElementsByClassName("fa-trash-o");
 
+function getDistrictInfo(districtId) {
 
-// Array.from(unpaid).forEach(function (element) {
-//   element.addEventListener('click', function () {
+    Promise.all([
+        fetch(`/districts/${districtId}/schools`).then(res => {
+            if (!res.ok) throw new Error(`HTTP error: ${res.status}`);
+            return res.json();
+        }),
+        fetch('/api/savedSchoolIds')
+            .then(res => res.ok ? res.json() : { ids: [] })
+            .catch(() => ({ ids: [] }))
+    ])
+        .then(([data, saved]) => {
 
-//     // element.innerText = element.innerText === 'Paid' ? 'Unpaid' : 'Paid'
-//     // // need a : after the green
-//     // element.style.background = element.innerText === 'Paid' ? 'green' : ''
-//     const id = element.dataset.id
-//     // const unpaidStat = element.innerText === 'Unpaid' ? true : false;
-//     // console.log(unpaidStat)
-//     // const msg = this.parentNode.parentNode.childNodes[3].innerText
-//     // const thumbUp = parseFloat(this.parentNode.parentNode.childNodes[5].innerText)
-//     fetch('messages', {
-//       method: 'put',
-//       headers: { 'Content-Type': 'application/json' },
-//       body: JSON.stringify({
-//         // 'unpaid': unpaidStat,
-//         'id': id
-//       })
-//     })
-//       .then(response => {
-//         if (response.ok) return response.json()
-//       })
-//       .then(data => {
-//         console.log(data)
-//         window.location.reload(true)
-//       })
-//   });
-// });
+            const schools = data.data;
+            const savedIds = new Set(saved.ids || []);
 
-// // Array.from(thumbUp).forEach(function(element) {
-// //       element.addEventListener('click', function(){
-// //         const name = this.parentNode.parentNode.childNodes[1].innerText
-// //         const msg = this.parentNode.parentNode.childNodes[3].innerText
-// //         const thumbUp = parseFloat(this.parentNode.parentNode.childNodes[5].innerText)
-// //         fetch('messages', {
-// //           method: 'put',
-// //           headers: {'Content-Type': 'application/json'},
-// //           body: JSON.stringify({
-// //             'name': name,
-// //             'msg': msg,
-// //             'thumbUp':thumbUp
-// //           })
-// //         })
-// //         .then(response => {
-// //           if (response.ok) return response.json()
-// //         })
-// //         .then(data => {
-// //           console.log(data)
-// //           window.location.reload(true)
-// //         })
-// //       });
-// // });
+            console.log(schools);
 
-// Array.from(thumbDown).forEach(function (element) {
-//   element.addEventListener('click', function () {
-//     const name = this.parentNode.parentNode.childNodes[1].innerText
-//     const msg = this.parentNode.parentNode.childNodes[3].innerText
-//     const thumbDown = parseFloat(this.parentNode.parentNode.childNodes[5].innerText)
-//     fetch('direction', {
-//       method: 'put',
-//       headers: { 'Content-Type': 'application/json' },
-//       body: JSON.stringify({
-//         'name': name,
-//         'msg': msg,
-//         'thumbUp': thumbDown
-//       })
-//     })
-//       .then(response => {
-//         if (response.ok) return response.json()
-//       })
-//       .then(data => {
-//         console.log(data)
-//         window.location.reload(true)
-//       })
-//   });
-// });
+            schInformation.innerText =
+                `Total Schools in District: ${schools.length}`;
 
-// Array.from(trash).forEach(function (element) {
-//   element.addEventListener('click', function () {
-//     console.log('Seth was here')
-//     const name = this.parentNode.parentNode.childNodes[1].innerText
-//     const msg = this.parentNode.parentNode.childNodes[3].innerText
-//     fetch('messages', {
-//       method: 'delete',
-//       headers: {
-//         'Content-Type': 'application/json'
-//       },
-//       body: JSON.stringify({
-//         'name': name,
-//         'msg': msg
-//       })
-//     }).then(function (response) {
-//       window.location.reload()
-//     })
-//   });
-// });
+            visInformation.innerHTML = '';
+
+            const bookmarkSvg =
+                '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M128 128C128 92.7 156.7 64 192 64L448 64C483.3 64 512 92.7 512 128L512 545.1C512 570.7 483.5 585.9 462.2 571.7L320 476.8L177.8 571.7C156.5 585.9 128 570.6 128 545.1L128 128zM192 112C183.2 112 176 119.2 176 128L176 515.2L293.4 437C309.5 426.3 330.5 426.3 346.6 437L464 515.2L464 128C464 119.2 456.8 112 448 112L192 112z"/></svg>';
+
+            schools.forEach(school => {
+
+                const schoolCard = document.createElement('div');
+                schoolCard.classList.add('districtCard');
+
+                const schoolLink = document.createElement('a');
+                schoolLink.href = `/school/${school.ncesId}`;
+
+                const schoolName = document.createElement('h3');
+                schoolName.innerText = school.name;
+
+                const schoolAddy = document.createElement('p');
+                schoolAddy.innerText = school.address
+                    ? `${school.address.street}, ${school.address.city}, ${school.address.state} ${school.address.zip}`
+                    : 'Address unavailable';
+
+                schoolLink.appendChild(schoolName);
+                schoolLink.appendChild(schoolAddy);
+
+                const saveBtn = document.createElement('button');
+                saveBtn.type = 'button';
+                saveBtn.classList.add('saveBtn');
+                saveBtn.setAttribute('aria-label', 'Save school');
+                saveBtn.innerHTML = bookmarkSvg;
+
+                if (savedIds.has(school.ncesId)) {
+                    saveBtn.classList.add('is-saved');
+                }
+
+                saveBtn.addEventListener('click', (event) => {
+                    event.preventDefault();
+                    event.stopPropagation();
+
+                    fetch('/saveSchool', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify({
+                            schoolId: school.ncesId,
+                            schoolName: school.name,
+                            schoolEnrollment: school.enrollment?.total,
+                            schoolTotEnroll: school.enrollment?.total,
+                            street: school.address?.street,
+                            city: school.address?.city,
+                            state: school.address?.state,
+                            zip: school.address?.zip,
+                            schoolAddress: school.address
+                        })
+                    })
+                        .then(res => res.json())
+                        .then(result => {
+                            saveBtn.classList.toggle('is-saved', result.isSaved);
+                        })
+                        .catch(error => console.error(error));
+                });
+
+                schoolCard.appendChild(schoolLink);
+                schoolCard.appendChild(saveBtn);
+                visInformation.appendChild(schoolCard);
+
+            });
+
+        })
+        .catch(error => console.error(error));
+}

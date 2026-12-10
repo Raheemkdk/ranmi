@@ -9,7 +9,7 @@ const savedSchoolSchema = mongoose.Schema({
         type: String,
         required: true
     },
-     schoolName: {
+    schoolName: {
         type: String,
         required: true
     },
@@ -18,7 +18,7 @@ const savedSchoolSchema = mongoose.Schema({
         min: 0,
         validate: Number.isInteger
     },
-     schoolRating: {
+    schoolRating: {
         type: Number,
         min: 0,
         max: 10
@@ -34,6 +34,15 @@ const savedSchoolSchema = mongoose.Schema({
         type: mongoose.Schema.Types.ObjectId,
         ref: 'User',
         required: true
+    },
+
+    status: {
+        type: String,
+        default: 'Interested'
+    },
+    notes: {
+        type: String,
+        default: ''
     }
 
 });

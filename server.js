@@ -14,19 +14,25 @@ const morgan = require('morgan');
 const cookieParser = require('cookie-parser');
 const bodyParser = require('body-parser');
 const session = require('express-session');
-const { GoogleGenAI } = require("@google/genai");
+// const { GoogleGenAI } = require("@google/genai");
 // Importing curriculum data
 const curriculum = require('./PaCurriculum/curriculum.json');
 
 
+
 // const { data } = require('react-router-dom');
 
-
+// getResources(
+//     '1650 N Woodbourne Rd, Langhorne, PA',
+//     'Tutoring centers'
+// )
+// .then(data => console.log(JSON.stringify(data, null, 2)))
+// .catch(console.error);
 // console.log(subjects);
 // Getting things from env
-const ai = new GoogleGenAI({
-  apiKey: process.env.GEMINI_API_KEY
-});
+// const ai = new GoogleGenAI({
+//   apiKey: process.env.GEMINI_API_KEY
+// });
 const aiModel = process.env.GEMINI_MODEL;
 const uri = process.env.MONGODB_URI
 // console.log(configDB.URI)
@@ -62,6 +68,61 @@ app.use(passport.initialize());
 app.use(passport.session()); // persistent login sessions
 app.use(flash()); // use connect-flash for flash messages stored in session
 
+// Resources Logic
+async function getResources(address, category) {
+
+    const url = 'https://places.googleapis.com/v1/places:searchText';
+
+    const response = await fetch(url, {
+        method: 'POST',
+
+        headers: {
+            'Content-Type': 'application/json',
+            'X-Goog-Api-Key': process.env.GOOGLE_PLACES_API_KEY,
+            'X-Goog-FieldMask': 'places.displayName,places.formattedAddress,places.googleMapsUri'
+        },
+
+        body: JSON.stringify({
+            textQuery: `${category} near ${address}`,
+            pageSize: 5
+        })
+    });
+
+    const data = await response.json();
+
+    if (!response.ok) {
+        console.error(data);
+        throw new Error('Failed to retrieve resources');
+    }
+
+    return data.places || [];
+}
+// Resources to search up around area
+app.get('/api/resources', async (req, res) => {
+
+    const { address, category } = req.query;
+
+    if (!address || !category) {
+        return res.status(400).json({
+            error: 'Address and category are required'
+        });
+    }
+
+    try {
+
+        const resources = await getResources(address, category);
+
+        res.json(resources);
+
+    } catch (error) {
+
+        console.error(error);
+
+        res.status(500).json({
+            error: 'Failed to retrieve resources'
+        });
+    }
+});
 // Testing curriculum
 // const subjects = curriculum
 //   .filter(item => item.grade === "8")
@@ -157,76 +218,113 @@ app.use(express.static(__dirname));
 // District Api 
 app.put('/api/districts', async (req, res) => {
   const userDisInp = req.body.districtName;
-  let schoolData;
-  let districtData;
-  // console.log(address)
-  try {
-    const dbDistrictData = await db.collection('district').findOne({ 'district': userDisInp })
-    if (dbDistrictData) {
-      districtData = dbDistrictData.districtData
-      schoolData = dbDistrictData.schools
+   let districtData;
+
+    try {
+
+        const dbDistrictData = await db.collection('district')
+            .findOne({ district: userDisInp });
+
+        if (dbDistrictData) {
+
+            districtData = dbDistrictData.districtData;
+
+        } else {
+
+            const response = await fetch(
+                `https://api.districtapi.dev/v1/districts/search?name=${encodeURIComponent(userDisInp)}`,
+                {
+                    headers: {
+                        'X-API-Key': process.env.DISTRICT_API_KEY
+                    }
+                }
+            );
+
+            if (!response.ok) {
+                throw new Error('District API request failed');
+            }
+
+            districtData = await response.json();
+
+            await db.collection('district').insertOne({
+                district: userDisInp,
+                districtData: districtData
+            });
+        }
+
+        res.json({ data: districtData });
+
+    } catch (error) {
+
+        console.error(error);
+        res.status(500).json({ error: 'API request failed' });
+
     }
-    else {
-
-
-      const response = await fetch(
-        //Encoded URI Compoenent is a way to clean input so it works in uri(spaces replaced with '+')
-        `https://api.districtapi.dev/v1/districts/search?name=${encodeURIComponent(userDisInp)}`,
-        {
-          headers: {
-            'X-API-Key': process.env.DISTRICT_API_KEY
-          }
-        }
-      );
-
-      districtData = await response.json();
-      console.log('Search input:', address);
-      console.log('API status:', response.status);
-      console.log('District response:', districtData);
-      const disId = districtData.data[0].ncesId
-      console.log(disId)
-
-      const schoolResponse = await fetch(
-        //Encoded URI Compoenent is a way to clean input so it works in uri(spaces replaced with '+')
-        `https://api.districtapi.dev/v1/districts/${disId}/schools?`,
-        {
-          headers: {
-            'X-API-Key': process.env.DISTRICT_API_KEY
-          }
-        }
-      );
-
-      const schoolResJson = await schoolResponse.json();
-      schoolData = schoolResJson//.data
-      db.collection('district').insertOne({ 'district': userDisInp, 'schools': schoolData, 'districtData': districtData })
-
-    } //end of else
-
-    // const schId = schoolResJson.data[0].ncesId
-    // console.log(schoolResJson)
-
-    // const schIdRes = await fetch(
-    //   `https://api.districtapi.dev/v1/schools/${schId}?`,
-
-    //   {
-    //     headers: {
-    //       'X-API-Key': process.env.DISTRICT_API_KEY
-    //     }
-    //   }
-    // );
-
-    // const schIdData = await schIdRes.json();
-    // console.log(schIdData)
-
-    res.json({ data: districtData, schoolData: schoolData, schIdData: 'not here' });
-
-
-  } catch (error) {
-    console.error(error);
-    res.status(500).json({ error: 'API request failed' });
-  }
 });
+// async function getDistrictDemographics(disId) {
 
+//     const response = await fetch(
+//         `https://educationdata.urban.org/api/v1/school-districts/ccd/enrollment/2023/grade-99/race/?leaid=${disId}`
+//     );
+
+//     if (!response.ok) {
+//     console.log('Status:', response.status);
+//     console.log('Response:', await response.text());
+
+//     throw new Error('Demographics API request failed');
+// }
+
+//     const data = await response.json();
+
+//     return data.results;
+// }
+// getDistrictDemographics('4218840')
+//     .then(data => console.log(data))
+//     .catch(error => console.error(error));
+// gettin ID from url based off what  the users pick
+app.get('/districts/:disId/schools', async (req, res) => {
+
+    const disId = req.params.disId;
+
+    try {
+
+        const dbSchools = await db.collection('districtSchools')
+            .findOne({ districtId: disId });
+
+        if (dbSchools) {
+            return res.json(dbSchools.schoolData);
+        }
+
+        const schoolResponse = await fetch(
+            `https://api.districtapi.dev/v1/districts/${disId}/schools`,
+            {
+                headers: {
+                    'X-API-Key': process.env.DISTRICT_API_KEY
+                }
+            }
+        );
+
+        if (!schoolResponse.ok) {
+            throw new Error('School API request failed');
+        }
+
+        const schoolData = await schoolResponse.json();
+
+        await db.collection('districtSchools').insertOne({
+            districtId: disId,
+            schoolData: schoolData
+        });
+
+        res.json(schoolData);
+
+    } catch (error) {
+
+        console.error(error);
+        res.status(500).json({ error: 'API request failed' });
+
+    }
+
+});
 // School page 
 app.get('/api/schools/:id', async (req, res) => {
   const schoolId = req.params.id

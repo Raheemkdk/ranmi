@@ -24,6 +24,16 @@ module.exports = function (app, passport, db, testGemini, curriculum) {
     })
   });
 
+  // Route for resources ======================
+  app.get('/resources', isLoggedIn, (req, res) => {
+
+    res.render('resources.ejs', {
+        address: req.query.address || '',
+        user: req.user
+    });
+
+});
+
   // School SECTION =========================
   app.get('/school/:id', isLoggedIn, function (req, res) {
     db.collection('messages').find().toArray((err, result) => {
@@ -75,6 +85,17 @@ module.exports = function (app, passport, db, testGemini, curriculum) {
   app.get('/gradeMatch', (req, res) => {
     res.render('gradeMatch.ejs');
   });
+  // Saved school ids for bookmark state
+  app.get('/api/savedSchoolIds', isLoggedIn, async (req, res) => {
+    try {
+      const schools = await savedSchool.find({ userId: req.user._id }).select('schoolId');
+      res.json({ ids: schools.map(s => s.schoolId) });
+    } catch (error) {
+      console.error(error);
+      res.status(500).json({ ids: [] });
+    }
+  });
+
   // Saved School SECTION =========================
   app.post('/saveSchool', isLoggedIn, async (req, res) => {
 
@@ -118,6 +139,13 @@ module.exports = function (app, passport, db, testGemini, curriculum) {
       res.status(500).send('Error saving school');
     }
   });
+
+  app.patch('/updateSavedSchool', isLoggedIn, async (req, res) => {
+
+    const { schoolId, status } = req.body;
+    const userId = req.user._id;
+
+});
 
   // Opening the Saved School EJS =========================
   app.get('/savedSchools', isLoggedIn, async (req, res) => {

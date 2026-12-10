@@ -57,14 +57,14 @@ fetch(`/api/schools/${schoolId}`)
         })
 
         document.getElementById('schoolName').innerText = school.name;
-        document.querySelector('#schoolDistrict').innerText = school.district.name;
-        document.getElementById('schoolAddress').innerText = `${school.address.street}, ${school.address.city}, ${school.address.state} ${school.address.zip}`;
-        document.getElementById('schoolGrades').innerText = `${school.grades.low} - 
-    ${school.grades.high}`;
+        document.getElementById('schoolNameCrumb').innerText = school.name;
+        document.getElementById('schoolAddress').innerText =
+            `${school.address.street}, ${school.address.city}, ${school.address.state} ${school.address.zip}`;
+        document.getElementById('schoolGrades').innerText =
+            `Grades ${school.grades.low} - ${school.grades.high}`;
 
         document.getElementById('schoolPhone').innerText = school.phone;
-        document.getElementById('schoolWebsite').innerText = school.website;
-        document.getElementById('schoolEnrollment').innerText = school.enrollment.total;
+
 
         // Created an array for grades so I can fill in the gap from 'KG - 04' and use array methods
         const allGrades =
@@ -79,9 +79,13 @@ fetch(`/api/schools/${schoolId}`)
         const grades = document.getElementById('gradeBtn')
         avalGrades.forEach(year => {
             const grdBtn = document.createElement('button')
+            grdBtn.classList.add('gradeBtn');
             grdBtn.innerText = year;
 
             grdBtn.addEventListener('click', () => {
+                grades.querySelector('.is-active')?.classList.remove('is-active');
+                grdBtn.classList.add('is-active');
+
                 // used an itenary operator to replace get rid of the 0 infront of grae to match what I am getting from my other Api
                 const grade = year === "KG" ? "K" : year.replace(/^0/, "");
                 console.log(grade);
@@ -95,12 +99,14 @@ fetch(`/api/schools/${schoolId}`)
 
                         data.forEach(item => {
                             const btn = document.createElement('button');
-
+                            
+                            btn.classList.add('gradeBtn');
                             btn.innerText = item.subject;
 
                             btn.addEventListener('click', () => {
                                 console.log(item.units);
-
+                                gradeSubject.querySelector('.is-active')?.classList.remove('is-active');
+                                btn.classList.add('is-active');
                                 
 
                                     subjectUnits.replaceChildren();
